@@ -1,5 +1,5 @@
 {
- "snapshot_at": "2026-12-01T05:37:50+00:00",
+ "snapshot_at": "2026-12-02T16:59:57+00:00",
  "series": [
   {
    "date": "2026-10-29",
@@ -204,32 +204,32 @@
   {
    "date": "2026-11-23",
    "capability": 100,
-   "velocity": 46.3,
-   "acceleration": 2.1,
-   "intelligence_index": 102.31,
-   "event_count": 101
+   "velocity": 50,
+   "acceleration": 5.8,
+   "intelligence_index": 102.5,
+   "event_count": 103
   },
   {
    "date": "2026-11-24",
    "capability": 100,
-   "velocity": 62.5,
-   "acceleration": 16.2,
-   "intelligence_index": 103.13,
+   "velocity": 66.1,
+   "acceleration": 16.1,
+   "intelligence_index": 103.31,
    "event_count": 102
   },
   {
    "date": "2026-11-25",
    "capability": 100,
-   "velocity": 53.4,
-   "acceleration": -9.1,
-   "intelligence_index": 102.67,
+   "velocity": 56.9,
+   "acceleration": -9.2,
+   "intelligence_index": 102.84,
    "event_count": 89
   },
   {
    "date": "2026-11-26",
    "capability": 100,
    "velocity": 28.3,
-   "acceleration": -25.1,
+   "acceleration": -28.6,
    "intelligence_index": 101.42,
    "event_count": 61
   },
@@ -263,7 +263,15 @@
    "velocity": 1.5,
    "acceleration": 0,
    "intelligence_index": 100.08,
-   "event_count": 84
+   "event_count": 103
+  },
+  {
+   "date": "2026-12-01",
+   "capability": 100,
+   "velocity": 1.4,
+   "acceleration": -0.1,
+   "intelligence_index": 100.07,
+   "event_count": 88
   }
  ],
  "models": [
