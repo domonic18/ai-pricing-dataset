@@ -1,8 +1,8 @@
 {
- "snapshot_at": "2026-12-04T10:47:08+00:00",
- "version": "pricing:2026-12-04;index:2026-12-03",
- "pricing_as_of": "2026-12-04",
- "index_as_of": "2026-12-03",
+ "snapshot_at": "2026-12-05T03:01:40+00:00",
+ "version": "pricing:2026-12-05;index:2026-12-04",
+ "pricing_as_of": "2026-12-05",
+ "index_as_of": "2026-12-04",
  "eci_as_of": "2026-11-20",
  "license": "CC BY 4.0",
  "quota": 5000
