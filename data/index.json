@@ -1,5 +1,5 @@
 {
- "snapshot_at": "2026-12-16T09:36:25+00:00",
+ "snapshot_at": "2026-12-17T01:53:49+00:00",
  "series": [
   {
    "date": "2026-10-29",
@@ -155,194 +155,194 @@
   },
   {
    "date": "2026-11-17",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 11.9,
    "acceleration": -10.6,
-   "intelligence_index": 99.08,
+   "intelligence_index": 98.88,
    "event_count": 103
   },
   {
    "date": "2026-11-18",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 6.8,
    "acceleration": -5.1,
-   "intelligence_index": 98.82,
+   "intelligence_index": 98.62,
    "event_count": 116
   },
   {
    "date": "2026-11-19",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 10.9,
    "acceleration": 4.1,
-   "intelligence_index": 99.03,
+   "intelligence_index": 98.83,
    "event_count": 95
   },
   {
    "date": "2026-11-20",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 18.8,
    "acceleration": 7.9,
-   "intelligence_index": 99.42,
+   "intelligence_index": 99.22,
    "event_count": 92
   },
   {
    "date": "2026-11-21",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 26,
    "acceleration": 7.2,
-   "intelligence_index": 99.78,
+   "intelligence_index": 99.58,
    "event_count": 48
   },
   {
    "date": "2026-11-22",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 44.2,
    "acceleration": 18.2,
-   "intelligence_index": 100.69,
+   "intelligence_index": 100.49,
    "event_count": 35
   },
   {
    "date": "2026-11-23",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 50,
    "acceleration": 5.8,
-   "intelligence_index": 100.98,
+   "intelligence_index": 100.78,
    "event_count": 103
   },
   {
    "date": "2026-11-24",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 66.1,
    "acceleration": 16.1,
-   "intelligence_index": 101.78,
+   "intelligence_index": 101.59,
    "event_count": 102
   },
   {
    "date": "2026-11-25",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 56.9,
    "acceleration": -9.2,
-   "intelligence_index": 101.33,
+   "intelligence_index": 101.13,
    "event_count": 89
   },
   {
    "date": "2026-11-26",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 28.3,
    "acceleration": -28.6,
-   "intelligence_index": 99.9,
+   "intelligence_index": 99.7,
    "event_count": 61
   },
   {
    "date": "2026-11-27",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 21,
    "acceleration": -7.3,
-   "intelligence_index": 99.53,
+   "intelligence_index": 99.33,
    "event_count": 76
   },
   {
    "date": "2026-11-28",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 4.7,
    "acceleration": -16.3,
-   "intelligence_index": 98.72,
+   "intelligence_index": 98.52,
    "event_count": 43
   },
   {
    "date": "2026-11-29",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 4.5,
    "acceleration": -0.2,
-   "intelligence_index": 98.7,
+   "intelligence_index": 98.5,
    "event_count": 49
   },
   {
    "date": "2026-11-30",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.5,
    "acceleration": -3,
-   "intelligence_index": 98.56,
+   "intelligence_index": 98.36,
    "event_count": 103
   },
   {
    "date": "2026-12-01",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.4,
    "acceleration": -0.1,
-   "intelligence_index": 98.55,
+   "intelligence_index": 98.35,
    "event_count": 102
   },
   {
    "date": "2026-12-02",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 6.9,
    "acceleration": 5.5,
-   "intelligence_index": 98.83,
+   "intelligence_index": 98.63,
    "event_count": 89
   },
   {
    "date": "2026-12-03",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 6.8,
    "acceleration": -0.1,
-   "intelligence_index": 98.82,
+   "intelligence_index": 98.62,
    "event_count": 76
   },
   {
    "date": "2026-12-04",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.3,
    "acceleration": -5.5,
-   "intelligence_index": 98.55,
+   "intelligence_index": 98.34,
    "event_count": 71
   },
   {
    "date": "2026-12-05",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.3,
    "acceleration": 0,
-   "intelligence_index": 98.55,
+   "intelligence_index": 98.34,
    "event_count": 52
   },
   {
    "date": "2026-12-06",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.3,
    "acceleration": 0,
-   "intelligence_index": 98.55,
+   "intelligence_index": 98.34,
    "event_count": 30
   },
   {
    "date": "2026-12-07",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.2,
    "acceleration": -0.1,
-   "intelligence_index": 98.54,
+   "intelligence_index": 98.34,
    "event_count": 73
   },
   {
    "date": "2026-12-08",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.2,
    "acceleration": 0,
-   "intelligence_index": 98.54,
+   "intelligence_index": 98.34,
    "event_count": 95
   },
   {
    "date": "2026-12-09",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.2,
    "acceleration": 0,
-   "intelligence_index": 98.54,
+   "intelligence_index": 98.34,
    "event_count": 85
   },
   {
    "date": "2026-12-10",
-   "capability": 98.48,
+   "capability": 98.28,
    "velocity": 1.1,
    "acceleration": -0.1,
-   "intelligence_index": 98.54,
+   "intelligence_index": 98.34,
    "event_count": 73
   },
   {
@@ -351,7 +351,7 @@
    "velocity": 3.3,
    "acceleration": 2.2,
    "intelligence_index": 100.17,
-   "event_count": 81
+   "event_count": 83
   },
   {
    "date": "2026-12-12",
@@ -375,7 +375,7 @@
    "velocity": 11.5,
    "acceleration": 1.9,
    "intelligence_index": 100.58,
-   "event_count": 86
+   "event_count": 88
   },
   {
    "date": "2026-12-15",
@@ -383,7 +383,15 @@
    "velocity": 13.3,
    "acceleration": 1.8,
    "intelligence_index": 100.67,
-   "event_count": 92
+   "event_count": 108
+  },
+  {
+   "date": "2026-12-16",
+   "capability": 100,
+   "velocity": 13,
+   "acceleration": -0.3,
+   "intelligence_index": 100.65,
+   "event_count": 79
   }
  ],
  "models": [
@@ -393,9 +401,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 174.91,
-   "ci_low": 170.94,
-   "ci_high": 179.3,
+   "eci": 175.08,
+   "ci_low": 171.1,
+   "ci_high": 179.63,
    "eci_date": "2026-12-11"
   },
   {
@@ -404,9 +412,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 172.26,
-   "ci_low": 169.14,
-   "ci_high": 175.77,
+   "eci": 172.06,
+   "ci_low": 168.99,
+   "ci_high": 175.57,
    "eci_date": "2026-11-09"
   },
   {
@@ -415,9 +423,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 170.58,
-   "ci_low": 167.57,
-   "ci_high": 173.95,
+   "eci": 170.54,
+   "ci_low": 167.53,
+   "ci_high": 173.9,
    "eci_date": "2026-11-17"
   },
   {
@@ -426,9 +434,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 170.44,
+   "eci": 170.48,
    "ci_low": 167.4,
-   "ci_high": 173.75,
+   "ci_high": 173.95,
    "eci_date": "2026-11-18"
   },
   {
@@ -437,9 +445,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 168.35,
-   "ci_low": 165.68,
-   "ci_high": 171.36,
+   "eci": 168.71,
+   "ci_low": 166.02,
+   "ci_high": 171.79,
    "eci_date": "2026-09-03"
   },
   {
@@ -448,10 +456,21 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 168.29,
-   "ci_low": 165.53,
-   "ci_high": 171.41,
+   "eci": 168.64,
+   "ci_low": 165.82,
+   "ci_high": 171.76,
    "eci_date": "2026-11-10"
+  },
+  {
+   "model": "GPT-6.2 Sol",
+   "display_name": "GPT-6.2 Sol",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 168.18,
+   "ci_low": 165.32,
+   "ci_high": 171.38,
+   "eci_date": "2026-11-17"
   },
   {
    "model": "GPT-6.1 Sol",
@@ -459,9 +478,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 167.89,
-   "ci_low": 165.24,
-   "ci_high": 170.91,
+   "eci": 167.9,
+   "ci_low": 165.25,
+   "ci_high": 170.86,
    "eci_date": "2026-09-29"
   },
   {
@@ -471,20 +490,9 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 167.79,
-   "ci_low": 165.12,
-   "ci_high": 170.78,
+   "ci_low": 165.2,
+   "ci_high": 170.73,
    "eci_date": "2026-09-22"
-  },
-  {
-   "model": "GPT-6.2 Sol",
-   "display_name": "GPT-6.2 Sol",
-   "organization": "OpenAI",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 167.49,
-   "ci_low": 164.71,
-   "ci_high": 170.53,
-   "eci_date": "2026-11-17"
   },
   {
    "model": "GPT-6.1 Terra",
@@ -492,43 +500,10 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 166.65,
-   "ci_low": 164.06,
-   "ci_high": 169.57,
+   "eci": 166.77,
+   "ci_low": 164.15,
+   "ci_high": 169.73,
    "eci_date": "2026-10-26"
-  },
-  {
-   "model": "Claude Fable 5.1",
-   "display_name": "Claude Fable 5.1",
-   "organization": "Anthropic",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 166.3,
-   "ci_low": 163.83,
-   "ci_high": 169.09,
-   "eci_date": "2026-09-01"
-  },
-  {
-   "model": "Gemini 4 Hydrogen",
-   "display_name": "Gemini 4 Hydrogen",
-   "organization": "Google DeepMind",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 165.92,
-   "ci_low": 163.3,
-   "ci_high": 168.8,
-   "eci_date": "2026-11-12"
-  },
-  {
-   "model": "Claude Sonnet 5.5",
-   "display_name": "Claude Sonnet 5.5",
-   "organization": "Anthropic",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 165.82,
-   "ci_low": 163.34,
-   "ci_high": 168.66,
-   "eci_date": "2026-09-28"
   },
   {
    "model": "Gemini 4 Argon",
@@ -536,10 +511,43 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 165.78,
-   "ci_low": 163.34,
-   "ci_high": 168.55,
+   "eci": 166.1,
+   "ci_low": 163.58,
+   "ci_high": 168.87,
    "eci_date": "2026-10-13"
+  },
+  {
+   "model": "Claude Fable 5.1",
+   "display_name": "Claude Fable 5.1",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 166.05,
+   "ci_low": 163.65,
+   "ci_high": 168.8,
+   "eci_date": "2026-09-01"
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "display_name": "Claude Sonnet 5.5",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 165.74,
+   "ci_low": 163.24,
+   "ci_high": 168.59,
+   "eci_date": "2026-09-28"
+  },
+  {
+   "model": "Gemini 4 Hydrogen",
+   "display_name": "Gemini 4 Hydrogen",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 165.58,
+   "ci_low": 163.06,
+   "ci_high": 168.43,
+   "eci_date": "2026-11-12"
   },
   {
    "model": "Claude Opus 5",
@@ -547,9 +555,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 164.1,
-   "ci_low": 161.8,
-   "ci_high": 166.69,
+   "eci": 164.11,
+   "ci_low": 161.76,
+   "ci_high": 166.76,
    "eci_date": "2026-07-24"
   },
   {
@@ -558,9 +566,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 163.7,
-   "ci_low": 161.42,
-   "ci_high": 166.17,
+   "eci": 163.68,
+   "ci_low": 161.44,
+   "ci_high": 166.21,
    "eci_date": "2026-06-09"
   },
   {
@@ -569,9 +577,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 163.44,
-   "ci_low": 161.14,
-   "ci_high": 165.98,
+   "eci": 163.32,
+   "ci_low": 161.15,
+   "ci_high": 165.83,
    "eci_date": "2026-09-22"
   },
   {
@@ -580,9 +588,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 162.76,
-   "ci_low": 160.6,
-   "ci_high": 165.19,
+   "eci": 162.77,
+   "ci_low": 160.62,
+   "ci_high": 165.15,
    "eci_date": "2026-07-09"
   },
   {
@@ -591,9 +599,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 162.56,
-   "ci_low": 159.95,
-   "ci_high": 165.43,
+   "eci": 162.59,
+   "ci_low": 160,
+   "ci_high": 165.41,
    "eci_date": "2026-04-23"
   },
   {
@@ -602,9 +610,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 161.51,
-   "ci_low": 159.42,
-   "ci_high": 163.83,
+   "eci": 161.26,
+   "ci_low": 159.17,
+   "ci_high": 163.58,
    "eci_date": "2026-10-12"
   },
   {
@@ -613,9 +621,9 @@
    "organization": "Moonshot",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 160.82,
-   "ci_low": 158.67,
-   "ci_high": 163.13,
+   "eci": 160.9,
+   "ci_low": 158.82,
+   "ci_high": 163.23,
    "eci_date": "2026-10-23"
   },
   {
@@ -624,9 +632,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 160.59,
-   "ci_low": 158.51,
-   "ci_high": 162.9,
+   "eci": 160.64,
+   "ci_low": 158.53,
+   "ci_high": 162.97,
    "eci_date": "2026-07-09"
   },
   {
@@ -635,9 +643,9 @@
    "organization": "Tencent",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 160.33,
-   "ci_low": 157.83,
-   "ci_high": 162.88,
+   "eci": 160.57,
+   "ci_low": 158.22,
+   "ci_high": 163.12,
    "eci_date": "2026-11-04"
   },
   {
@@ -646,9 +654,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 160.16,
-   "ci_low": 157.7,
-   "ci_high": 162.85,
+   "eci": 160.25,
+   "ci_low": 157.81,
+   "ci_high": 162.96,
    "eci_date": "2026-12-08"
   },
   {
@@ -658,8 +666,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 160.15,
-   "ci_low": 157.79,
-   "ci_high": 162.81,
+   "ci_low": 157.85,
+   "ci_high": 162.64,
    "eci_date": "2026-03-05"
   },
   {
@@ -668,9 +676,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 160.01,
-   "ci_low": 157.98,
-   "ci_high": 162.21,
+   "eci": 160.1,
+   "ci_low": 158.03,
+   "ci_high": 162.38,
    "eci_date": "2026-10-07"
   },
   {
@@ -679,9 +687,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 159.89,
+   "eci": 159.94,
    "ci_low": 158.04,
-   "ci_high": 162.01,
+   "ci_high": 162.13,
    "eci_date": "2026-04-23"
   },
   {
@@ -690,7 +698,7 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 159.73,
+   "eci": 159.75,
    "ci_low": 157.61,
    "ci_high": 162.08,
    "eci_date": "2026-11-16"
@@ -701,21 +709,10 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 159.63,
-   "ci_low": 157.64,
-   "ci_high": 161.78,
+   "eci": 159.64,
+   "ci_low": 157.74,
+   "ci_high": 161.69,
    "eci_date": "2026-05-28"
-  },
-  {
-   "model": "Inkling 2 Small",
-   "display_name": "Inkling 2 Small",
-   "organization": "Thinking Machines",
-   "country": "United States of America",
-   "accessibility_group": "Open weights",
-   "eci": 158.84,
-   "ci_low": 156.42,
-   "ci_high": 161.44,
-   "eci_date": "2026-11-05"
   },
   {
    "model": "DeepSeek V4.1 Flash 1017",
@@ -723,10 +720,21 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 158.81,
-   "ci_low": 156.71,
-   "ci_high": 161.05,
+   "eci": 158.89,
+   "ci_low": 156.81,
+   "ci_high": 161.13,
    "eci_date": "2026-10-17"
+  },
+  {
+   "model": "Inkling 2 Small",
+   "display_name": "Inkling 2 Small",
+   "organization": "Thinking Machines",
+   "country": "United States of America",
+   "accessibility_group": "Open weights",
+   "eci": 158.87,
+   "ci_low": 156.43,
+   "ci_high": 161.53,
+   "eci_date": "2026-11-05"
   },
   {
    "model": "Gemini 3.8 Flash",
@@ -734,9 +742,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 158.56,
-   "ci_low": 156.7,
-   "ci_high": 160.63,
+   "eci": 158.55,
+   "ci_low": 156.68,
+   "ci_high": 160.53,
    "eci_date": "2026-09-02"
   },
   {
@@ -745,9 +753,9 @@
    "organization": "Moonshot",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 158.35,
-   "ci_low": 156.52,
-   "ci_high": 160.42,
+   "eci": 158.38,
+   "ci_low": 156.59,
+   "ci_high": 160.4,
    "eci_date": "2026-07-16"
   },
   {
@@ -756,9 +764,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 158.26,
-   "ci_low": 156.34,
-   "ci_high": 160.37,
+   "eci": 158.2,
+   "ci_low": 156.26,
+   "ci_high": 160.32,
    "eci_date": "2026-09-02"
   },
   {
@@ -767,9 +775,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 158.21,
-   "ci_low": 156.15,
-   "ci_high": 160.44,
+   "eci": 158.16,
+   "ci_low": 156.02,
+   "ci_high": 160.45,
    "eci_date": "2026-11-09"
   },
   {
@@ -778,10 +786,21 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 158.1,
-   "ci_low": 156.21,
-   "ci_high": 160.17,
+   "eci": 158.11,
+   "ci_low": 156.24,
+   "ci_high": 160.22,
    "eci_date": "2026-08-13"
+  },
+  {
+   "model": "GPT-5.4",
+   "display_name": "GPT-5.4",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 157.71,
+   "ci_low": 155.96,
+   "ci_high": 159.63,
+   "eci_date": "2026-03-05"
   },
   {
    "model": "Amazon Ergo",
@@ -789,9 +808,9 @@
    "organization": "Amazon",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 157.72,
-   "ci_low": 155.47,
-   "ci_high": 160.23,
+   "eci": 157.71,
+   "ci_low": 155.45,
+   "ci_high": 160.16,
    "eci_date": "2026-12-01"
   },
   {
@@ -801,20 +820,9 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 157.68,
-   "ci_low": 155.84,
-   "ci_high": 159.72,
+   "ci_low": 155.79,
+   "ci_high": 159.73,
    "eci_date": "2026-08-12"
-  },
-  {
-   "model": "GPT-5.4",
-   "display_name": "GPT-5.4",
-   "organization": "OpenAI",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 157.67,
-   "ci_low": 155.94,
-   "ci_high": 159.6,
-   "eci_date": "2026-03-05"
   },
   {
    "model": "Qwen 3.8 Max",
@@ -823,20 +831,9 @@
    "country": "China",
    "accessibility_group": "Closed weights",
    "eci": 157.42,
-   "ci_low": 155.47,
-   "ci_high": 159.57,
+   "ci_low": 155.43,
+   "ci_high": 159.52,
    "eci_date": "2026-08-02"
-  },
-  {
-   "model": "GPT-5.2 Pro",
-   "display_name": "GPT-5.2 Pro",
-   "organization": "OpenAI",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 157.28,
-   "ci_low": 155.07,
-   "ci_high": 159.7,
-   "eci_date": "2025-12-11"
   },
   {
    "model": "Claude Opus 4.7",
@@ -846,8 +843,19 @@
    "accessibility_group": "Closed weights",
    "eci": 157.28,
    "ci_low": 155.49,
-   "ci_high": 159.19,
+   "ci_high": 159.2,
    "eci_date": "2026-04-16"
+  },
+  {
+   "model": "GPT-5.2 Pro",
+   "display_name": "GPT-5.2 Pro",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 157.27,
+   "ci_low": 155.1,
+   "ci_high": 159.6,
+   "eci_date": "2025-12-11"
   },
   {
    "model": "GLM-5.3",
@@ -855,9 +863,9 @@
    "organization": "Z.ai (Zhipu AI)",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 156.94,
-   "ci_low": 155.05,
-   "ci_high": 159,
+   "eci": 156.97,
+   "ci_low": 155.08,
+   "ci_high": 159.06,
    "eci_date": "2026-08-14"
   },
   {
@@ -866,9 +874,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 156.84,
-   "ci_low": 155.01,
-   "ci_high": 158.79,
+   "eci": 156.82,
+   "ci_low": 155.03,
+   "ci_high": 158.77,
    "eci_date": "2026-09-09"
   },
   {
@@ -877,9 +885,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 156.75,
-   "ci_low": 155,
-   "ci_high": 158.64,
+   "eci": 156.77,
+   "ci_low": 155.03,
+   "ci_high": 158.68,
    "eci_date": "2026-07-09"
   },
   {
@@ -889,8 +897,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 156.74,
-   "ci_low": 154.83,
-   "ci_high": 158.78,
+   "ci_low": 154.84,
+   "ci_high": 158.77,
    "eci_date": "2026-06-30"
   },
   {
@@ -899,9 +907,9 @@
    "organization": "Z.ai (Zhipu AI)",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 156.68,
-   "ci_low": 154.59,
-   "ci_high": 158.96,
+   "eci": 156.66,
+   "ci_low": 154.61,
+   "ci_high": 158.83,
    "eci_date": "2026-11-23"
   },
   {
@@ -910,9 +918,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 156.63,
-   "ci_low": 154.85,
-   "ci_high": 158.5,
+   "eci": 156.65,
+   "ci_low": 154.84,
+   "ci_high": 158.57,
    "eci_date": "2026-09-22"
   },
   {
@@ -921,9 +929,9 @@
    "organization": "xAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 156.4,
-   "ci_low": 154.57,
-   "ci_high": 158.31,
+   "eci": 156.51,
+   "ci_low": 154.71,
+   "ci_high": 158.48,
    "eci_date": "2026-09-21"
   },
   {
@@ -933,8 +941,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 156.13,
-   "ci_low": 154.44,
-   "ci_high": 157.92,
+   "ci_low": 154.49,
+   "ci_high": 157.97,
    "eci_date": "2026-02-05"
   },
   {
@@ -943,9 +951,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 156,
-   "ci_low": 154.36,
-   "ci_high": 157.8,
+   "eci": 156.02,
+   "ci_low": 154.37,
+   "ci_high": 157.83,
    "eci_date": "2026-02-19"
   },
   {
@@ -954,9 +962,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 155.91,
-   "ci_low": 153.95,
-   "ci_high": 158.05,
+   "eci": 155.9,
+   "ci_low": 153.98,
+   "ci_high": 157.89,
    "eci_date": "2026-09-01"
   },
   {
@@ -965,9 +973,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 155.83,
-   "ci_low": 154.06,
-   "ci_high": 157.76,
+   "eci": 155.84,
+   "ci_low": 154.08,
+   "ci_high": 157.71,
    "eci_date": "2026-08-13"
   },
   {
@@ -976,9 +984,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 155.49,
-   "ci_low": 153.46,
-   "ci_high": 157.69,
+   "eci": 155.56,
+   "ci_low": 153.68,
+   "ci_high": 157.68,
    "eci_date": "2026-10-15"
   },
   {
@@ -988,8 +996,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 155.29,
-   "ci_low": 153.51,
-   "ci_high": 157.19,
+   "ci_low": 153.53,
+   "ci_high": 157.15,
    "eci_date": "2026-05-19"
   },
   {
@@ -999,9 +1007,20 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 155.09,
-   "ci_low": 153.31,
-   "ci_high": 156.98,
+   "ci_low": 153.38,
+   "ci_high": 156.94,
    "eci_date": "2026-07-21"
+  },
+  {
+   "model": "Muse Spark 1.2",
+   "display_name": "Muse Spark 1.2",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 154.94,
+   "ci_low": 152.75,
+   "ci_high": 157.28,
+   "eci_date": "2026-08-05"
   },
   {
    "model": "Mistral Large 4",
@@ -1009,9 +1028,9 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Open weights",
-   "eci": 154.9,
-   "ci_low": 152.6,
-   "ci_high": 157.29,
+   "eci": 154.91,
+   "ci_low": 152.47,
+   "ci_high": 157.39,
    "eci_date": "2026-10-29"
   },
   {
@@ -1020,21 +1039,10 @@
    "organization": "xAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 154.85,
+   "eci": 154.86,
    "ci_low": 153.18,
-   "ci_high": 156.64,
+   "ci_high": 156.65,
    "eci_date": "2026-07-08"
-  },
-  {
-   "model": "Muse Spark 1.2",
-   "display_name": "Muse Spark 1.2",
-   "organization": "Meta AI",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 154.79,
-   "ci_low": 152.48,
-   "ci_high": 157.19,
-   "eci_date": "2026-08-05"
   },
   {
    "model": "Muse Spark 1.1",
@@ -1042,8 +1050,8 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 154.74,
-   "ci_low": 152.22,
+   "eci": 154.75,
+   "ci_low": 152.28,
    "ci_high": 157.36,
    "eci_date": "2026-07-09"
   },
@@ -1054,8 +1062,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 154.48,
-   "ci_low": 152.94,
-   "ci_high": 156.17,
+   "ci_low": 152.93,
+   "ci_high": 156.16,
    "eci_date": "2025-12-11"
   },
   {
@@ -1064,9 +1072,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 154.4,
+   "eci": 154.39,
    "ci_low": 152.55,
-   "ci_high": 156.34,
+   "ci_high": 156.33,
    "eci_date": "2026-05-19"
   },
   {
@@ -1075,9 +1083,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 154.31,
-   "ci_low": 152.54,
-   "ci_high": 156.25,
+   "eci": 154.32,
+   "ci_low": 152.56,
+   "ci_high": 156.22,
    "eci_date": "2026-07-31"
   },
   {
@@ -1086,9 +1094,9 @@
    "organization": "Z.ai (Zhipu AI)",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 153.66,
-   "ci_low": 152.03,
-   "ci_high": 155.41,
+   "eci": 153.64,
+   "ci_low": 151.97,
+   "ci_high": 155.4,
    "eci_date": "2026-08-20"
   },
   {
@@ -1097,9 +1105,9 @@
    "organization": "Z.ai (Zhipu AI)",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 153.09,
-   "ci_low": 151.52,
-   "ci_high": 154.85,
+   "eci": 153.1,
+   "ci_low": 151.49,
+   "ci_high": 154.88,
    "eci_date": "2026-06-16"
   },
   {
@@ -1108,21 +1116,10 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 153.06,
-   "ci_low": 150.99,
-   "ci_high": 155.3,
+   "eci": 153.1,
+   "ci_low": 151.07,
+   "ci_high": 155.24,
    "eci_date": "2026-04-08"
-  },
-  {
-   "model": "Mistral Large 4 Preview",
-   "display_name": "Mistral Large 4 Preview",
-   "organization": "Mistral AI",
-   "country": "France",
-   "accessibility_group": "Open weights",
-   "eci": 152.96,
-   "ci_low": 151.24,
-   "ci_high": 154.83,
-   "eci_date": "2026-10-06"
   },
   {
    "model": "Gemini 3 Pro",
@@ -1130,10 +1127,21 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 152.93,
-   "ci_low": 151.39,
-   "ci_high": 154.55,
+   "eci": 152.98,
+   "ci_low": 151.42,
+   "ci_high": 154.62,
    "eci_date": "2025-11-18"
+  },
+  {
+   "model": "Mistral Large 4 Preview",
+   "display_name": "Mistral Large 4 Preview",
+   "organization": "Mistral AI",
+   "country": "France",
+   "accessibility_group": "Open weights",
+   "eci": 152.98,
+   "ci_low": 151.27,
+   "ci_high": 154.77,
+   "eci_date": "2026-10-06"
   },
   {
    "model": "Claude Sonnet 4.6",
@@ -1141,9 +1149,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 152.75,
-   "ci_low": 151.11,
-   "ci_high": 154.46,
+   "eci": 152.77,
+   "ci_low": 151.16,
+   "ci_high": 154.45,
    "eci_date": "2026-02-17"
   },
   {
@@ -1152,9 +1160,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 152.27,
-   "ci_low": 150.77,
-   "ci_high": 153.85,
+   "eci": 152.29,
+   "ci_low": 150.83,
+   "ci_high": 153.88,
    "eci_date": "2025-12-17"
   },
   {
@@ -1163,9 +1171,9 @@
    "organization": "xAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 152.18,
-   "ci_low": 150.54,
-   "ci_high": 153.92,
+   "eci": 152.2,
+   "ci_low": 150.58,
+   "ci_high": 153.88,
    "eci_date": "2026-02-17"
   },
   {
@@ -1174,9 +1182,9 @@
    "organization": "Moonshot",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 151.84,
-   "ci_low": 150.16,
-   "ci_high": 153.56,
+   "eci": 151.85,
+   "ci_low": 150.19,
+   "ci_high": 153.59,
    "eci_date": "2026-04-20"
   },
   {
@@ -1185,9 +1193,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 151.69,
-   "ci_low": 150.17,
-   "ci_high": 153.31,
+   "eci": 151.68,
+   "ci_low": 150.18,
+   "ci_high": 153.24,
    "eci_date": "2025-11-24"
   },
   {
@@ -1197,9 +1205,20 @@
    "country": "United States of America",
    "accessibility_group": "Open weights",
    "eci": 151.55,
-   "ci_low": 149.77,
-   "ci_high": 153.38,
+   "ci_low": 149.8,
+   "ci_high": 153.36,
    "eci_date": "2026-11-20"
+  },
+  {
+   "model": "Qwen 3.8 27B",
+   "display_name": "Qwen 3.8 27B",
+   "organization": "Alibaba",
+   "country": "China",
+   "accessibility_group": "Open weights",
+   "eci": 151.49,
+   "ci_low": 149.84,
+   "ci_high": 153.21,
+   "eci_date": "2026-08-14"
   },
   {
    "model": "GPT-5 Pro",
@@ -1208,20 +1227,9 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 151.38,
-   "ci_low": 149.47,
-   "ci_high": 153.4,
+   "ci_low": 149.52,
+   "ci_high": 153.34,
    "eci_date": "2025-10-07"
-  },
-  {
-   "model": "Qwen 3.8 27B",
-   "display_name": "Qwen 3.8 27B",
-   "organization": "Alibaba",
-   "country": "China",
-   "accessibility_group": "Open weights",
-   "eci": 151.31,
-   "ci_low": 149.62,
-   "ci_high": 153.12,
-   "eci_date": "2026-08-14"
   },
   {
    "model": "Qwen4-35B-A3B",
@@ -1230,8 +1238,8 @@
    "country": "China",
    "accessibility_group": "Other",
    "eci": 151.21,
-   "ci_low": 149.21,
-   "ci_high": 153.33,
+   "ci_low": 149.17,
+   "ci_high": 153.28,
    "eci_date": "2026-12-04"
   },
   {
@@ -1242,7 +1250,7 @@
    "accessibility_group": "Open weights",
    "eci": 151.18,
    "ci_low": 149.26,
-   "ci_high": 153.19,
+   "ci_high": 153.21,
    "eci_date": "2026-06-12"
   },
   {
@@ -1251,9 +1259,9 @@
    "organization": "Reflection",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 151.13,
-   "ci_low": 149.11,
-   "ci_high": 153.23,
+   "eci": 151.15,
+   "ci_low": 149.01,
+   "ci_high": 153.31,
    "eci_date": "2026-10-05"
   },
   {
@@ -1262,9 +1270,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 150.92,
-   "ci_low": 149.39,
-   "ci_high": 152.49,
+   "eci": 150.93,
+   "ci_low": 149.44,
+   "ci_high": 152.48,
    "eci_date": "2025-11-13"
   },
   {
@@ -1273,9 +1281,9 @@
    "organization": "Thinking Machines",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 150.75,
-   "ci_low": 149.12,
-   "ci_high": 152.41,
+   "eci": 150.73,
+   "ci_low": 149.15,
+   "ci_high": 152.38,
    "eci_date": "2026-07-15"
   },
   {
@@ -1284,9 +1292,9 @@
    "organization": "Z.ai (Zhipu AI)",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 150.66,
-   "ci_low": 148.7,
-   "ci_high": 152.73,
+   "eci": 150.67,
+   "ci_low": 148.76,
+   "ci_high": 152.63,
    "eci_date": "2026-04-07"
   },
   {
@@ -1296,8 +1304,8 @@
    "country": "China",
    "accessibility_group": "Open weights",
    "eci": 150.2,
-   "ci_low": 148.59,
-   "ci_high": 151.94,
+   "ci_low": 148.48,
+   "ci_high": 151.91,
    "eci_date": "2026-04-24"
   },
   {
@@ -1307,8 +1315,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 150.01,
-   "ci_low": 148.17,
-   "ci_high": 151.87,
+   "ci_low": 148.16,
+   "ci_high": 151.91,
    "eci_date": "2026-04-17"
   },
   {
@@ -1328,9 +1336,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Other",
-   "eci": 149.76,
-   "ci_low": 147.8,
-   "ci_high": 151.78,
+   "eci": 149.8,
+   "ci_low": 147.9,
+   "ci_high": 151.85,
    "eci_date": "2026-04-20"
   },
   {
@@ -1339,9 +1347,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 149.44,
-   "ci_low": 147.83,
-   "ci_high": 151.12,
+   "eci": 149.45,
+   "ci_low": 147.87,
+   "ci_high": 151.07,
    "eci_date": "2026-03-17"
   },
   {
@@ -1350,9 +1358,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 148.91,
-   "ci_low": 146.98,
-   "ci_high": 150.84,
+   "eci": 148.92,
+   "ci_low": 147.02,
+   "ci_high": 150.88,
    "eci_date": "2026-03-31"
   },
   {
@@ -1361,9 +1369,9 @@
    "organization": "MiniMax",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 148.83,
-   "ci_low": 146.86,
-   "ci_high": 150.79,
+   "eci": 148.82,
+   "ci_low": 146.84,
+   "ci_high": 150.81,
    "eci_date": "2026-06-01"
   },
   {
@@ -1372,9 +1380,9 @@
    "organization": "Moonshot",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 148.79,
-   "ci_low": 147.25,
-   "ci_high": 150.33,
+   "eci": 148.8,
+   "ci_low": 147.36,
+   "ci_high": 150.3,
    "eci_date": "2026-01-27"
   },
   {
@@ -1384,8 +1392,8 @@
    "country": "United States of America",
    "accessibility_group": "Open weights",
    "eci": 148.46,
-   "ci_low": 146.96,
-   "ci_high": 149.98,
+   "ci_low": 147,
+   "ci_high": 149.96,
    "eci_date": "2026-07-15"
   },
   {
@@ -1394,9 +1402,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 148.02,
-   "ci_low": 146.07,
-   "ci_high": 150.1,
+   "eci": 148.01,
+   "ci_low": 146.01,
+   "ci_high": 150.01,
    "eci_date": "2026-06-02"
   },
   {
@@ -1406,8 +1414,8 @@
    "country": "China",
    "accessibility_group": "Open weights",
    "eci": 147.89,
-   "ci_low": 145.85,
-   "ci_high": 149.97,
+   "ci_low": 145.89,
+   "ci_high": 149.96,
    "eci_date": "2026-02-13"
   },
   {
@@ -1416,9 +1424,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 147.54,
-   "ci_low": 146.11,
-   "ci_high": 148.95,
+   "eci": 147.53,
+   "ci_low": 146.13,
+   "ci_high": 148.92,
    "eci_date": "2025-09-29"
   },
   {
@@ -1428,20 +1436,9 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 147.42,
-   "ci_low": 145.57,
-   "ci_high": 149.33,
+   "ci_low": 145.61,
+   "ci_high": 149.31,
    "eci_date": "2025-06-10"
-  },
-  {
-   "model": "Nemotron 3 Ultra",
-   "display_name": "Nemotron 3 Ultra",
-   "organization": "Nvidia",
-   "country": "United States of America",
-   "accessibility_group": "Open weights",
-   "eci": 147.29,
-   "ci_low": 145.34,
-   "ci_high": 149.26,
-   "eci_date": "2026-06-04"
   },
   {
    "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
@@ -1449,10 +1446,21 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Other",
-   "eci": 147.29,
-   "ci_low": 145.45,
-   "ci_high": 149.19,
+   "eci": 147.32,
+   "ci_low": 145.5,
+   "ci_high": 149.16,
    "eci_date": "2026-02-16"
+  },
+  {
+   "model": "Nemotron 3 Ultra",
+   "display_name": "Nemotron 3 Ultra",
+   "organization": "Nvidia",
+   "country": "United States of America",
+   "accessibility_group": "Open weights",
+   "eci": 147.32,
+   "ci_low": 145.36,
+   "ci_high": 149.35,
+   "eci_date": "2026-06-04"
   },
   {
    "model": "o3",
@@ -1460,9 +1468,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 147.05,
-   "ci_low": 145.62,
-   "ci_high": 148.49,
+   "eci": 147.04,
+   "ci_low": 145.63,
+   "ci_high": 148.48,
    "eci_date": "2025-04-16"
   },
   {
@@ -1471,9 +1479,9 @@
    "organization": "xAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 146.9,
-   "ci_low": 145.39,
-   "ci_high": 148.4,
+   "eci": 146.93,
+   "ci_low": 145.49,
+   "ci_high": 148.34,
    "eci_date": "2025-07-09"
   },
   {
@@ -1482,9 +1490,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 146.86,
-   "ci_low": 144.88,
-   "ci_high": 148.87,
+   "eci": 146.85,
+   "ci_low": 144.85,
+   "ci_high": 148.9,
    "eci_date": "2026-04-22"
   },
   {
@@ -1493,9 +1501,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 146.84,
-   "ci_low": 143.54,
-   "ci_high": 150.2,
+   "eci": 146.79,
+   "ci_low": 143.36,
+   "ci_high": 150.18,
    "eci_date": "2026-04-24"
   },
   {
@@ -1504,9 +1512,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 146.55,
-   "ci_low": 144.98,
-   "ci_high": 148.16,
+   "eci": 146.54,
+   "ci_low": 144.93,
+   "ci_high": 148.21,
    "eci_date": "2026-03-17"
   },
   {
@@ -1515,10 +1523,32 @@
    "organization": "Z.ai (Zhipu AI)",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 146.47,
-   "ci_low": 144.97,
-   "ci_high": 147.99,
+   "eci": 146.48,
+   "ci_low": 144.91,
+   "ci_high": 148.08,
    "eci_date": "2026-02-11"
+  },
+  {
+   "model": "Gemma 4 31B IT",
+   "display_name": "Gemma 4 31B IT",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "accessibility_group": "Open weights",
+   "eci": 146.47,
+   "ci_low": 144.74,
+   "ci_high": 148.24,
+   "eci_date": "2026-04-02"
+  },
+  {
+   "model": "Gemma 4 31B IT QAT",
+   "display_name": "Gemma 4 31B IT QAT",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "accessibility_group": "Open weights",
+   "eci": 146.34,
+   "ci_low": 144.23,
+   "ci_high": 148.51,
+   "eci_date": "2026-06-05"
   },
   {
    "model": "DeepSeek-V3.2",
@@ -1526,9 +1556,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 146.24,
-   "ci_low": 144.76,
-   "ci_high": 147.71,
+   "eci": 146.25,
+   "ci_low": 144.77,
+   "ci_high": 147.74,
    "eci_date": "2025-12-01"
   },
   {
@@ -1538,8 +1568,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 146.14,
-   "ci_low": 144.59,
-   "ci_high": 147.64,
+   "ci_low": 144.6,
+   "ci_high": 147.69,
    "eci_date": "2025-08-07"
   },
   {
@@ -1548,9 +1578,9 @@
    "organization": "ByteDance",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 145.69,
-   "ci_low": 142.87,
-   "ci_high": 148.88,
+   "eci": 145.73,
+   "ci_low": 142.8,
+   "ci_high": 148.87,
    "eci_date": "2025-12-18"
   },
   {
@@ -1559,9 +1589,9 @@
    "organization": "Moonshot",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 145.53,
-   "ci_low": 143.67,
-   "ci_high": 147.38,
+   "eci": 145.52,
+   "ci_low": 143.68,
+   "ci_high": 147.31,
    "eci_date": "2025-11-06"
   },
   {
@@ -1570,21 +1600,10 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 145.5,
-   "ci_low": 143.93,
-   "ci_high": 147.08,
-   "eci_date": "2026-07-21"
-  },
-  {
-   "model": "Gemma 4 31B IT",
-   "display_name": "Gemma 4 31B IT",
-   "organization": "Google DeepMind",
-   "country": "United States of America",
-   "accessibility_group": "Open weights",
    "eci": 145.48,
-   "ci_low": 143.54,
-   "ci_high": 147.41,
-   "eci_date": "2026-04-02"
+   "ci_low": 143.9,
+   "ci_high": 147.06,
+   "eci_date": "2026-07-21"
   },
   {
    "model": "o4-mini",
@@ -1592,9 +1611,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 145.32,
-   "ci_low": 143.86,
-   "ci_high": 146.81,
+   "eci": 145.3,
+   "ci_low": 143.89,
+   "ci_high": 146.72,
    "eci_date": "2025-04-16"
   },
   {
@@ -1604,20 +1623,9 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 144.91,
-   "ci_low": 143.57,
-   "ci_high": 146.29,
+   "ci_low": 143.55,
+   "ci_high": 146.25,
    "eci_date": "2025-06-05"
-  },
-  {
-   "model": "Claude Opus 4.1",
-   "display_name": "Claude Opus 4.1",
-   "organization": "Anthropic",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 144.66,
-   "ci_low": 142.88,
-   "ci_high": 146.37,
-   "eci_date": "2025-08-05"
   },
   {
    "model": "Gemini 3.1 Flash-Lite",
@@ -1625,10 +1633,21 @@
    "organization": "Google",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 144.63,
-   "ci_low": 142.7,
-   "ci_high": 146.56,
+   "eci": 144.65,
+   "ci_low": 142.69,
+   "ci_high": 146.57,
    "eci_date": "2026-03-03"
+  },
+  {
+   "model": "Claude Opus 4.1",
+   "display_name": "Claude Opus 4.1",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 144.64,
+   "ci_low": 143,
+   "ci_high": 146.3,
+   "eci_date": "2025-08-05"
   },
   {
    "model": "DeepSeek-V3.2-Exp",
@@ -1637,8 +1656,8 @@
    "country": "China",
    "accessibility_group": "Open weights",
    "eci": 144.43,
-   "ci_low": 142.14,
-   "ci_high": 146.68,
+   "ci_low": 142.15,
+   "ci_high": 146.72,
    "eci_date": "2025-09-29"
   },
   {
@@ -1647,9 +1666,9 @@
    "organization": "xAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 144.29,
-   "ci_low": 142.14,
-   "ci_high": 146.33,
+   "eci": 144.28,
+   "ci_low": 142.17,
+   "ci_high": 146.4,
    "eci_date": "2025-09-19"
   },
   {
@@ -1658,21 +1677,10 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 144.22,
-   "ci_low": 142.38,
-   "ci_high": 146.02,
+   "eci": 144.23,
+   "ci_low": 142.42,
+   "ci_high": 146.01,
    "eci_date": "2026-04-14"
-  },
-  {
-   "model": "Qwen3.5-35B-A3B",
-   "display_name": "Qwen3.5-35B-A3B",
-   "organization": "Alibaba",
-   "country": "China",
-   "accessibility_group": "Open weights",
-   "eci": 144.07,
-   "ci_low": 141.61,
-   "ci_high": 146.58,
-   "eci_date": "2026-02-24"
   },
   {
    "model": "Gemini 2.5 Pro (Mar 2025)",
@@ -1680,21 +1688,21 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 144.02,
-   "ci_low": 142.04,
-   "ci_high": 146.03,
+   "eci": 144.07,
+   "ci_low": 142.21,
+   "ci_high": 146.01,
    "eci_date": "2025-03-31"
   },
   {
-   "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
-   "display_name": "Qwen 3.5 Flash (hosted 35B-A3B)",
+   "model": "Qwen3.5-35B-A3B",
+   "display_name": "Qwen3.5-35B-A3B",
    "organization": "Alibaba",
    "country": "China",
-   "accessibility_group": "Other",
-   "eci": 144,
-   "ci_low": 142.09,
-   "ci_high": 145.84,
-   "eci_date": "2026-02-25"
+   "accessibility_group": "Open weights",
+   "eci": 144.06,
+   "ci_low": 141.58,
+   "ci_high": 146.69,
+   "eci_date": "2026-02-24"
   },
   {
    "model": "Qwen 3.6 Flash",
@@ -1702,10 +1710,21 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Other",
-   "eci": 143.93,
-   "ci_low": 142.02,
-   "ci_high": 145.81,
+   "eci": 143.96,
+   "ci_low": 142.06,
+   "ci_high": 145.84,
    "eci_date": "2026-04-27"
+  },
+  {
+   "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
+   "display_name": "Qwen 3.5 Flash (hosted 35B-A3B)",
+   "organization": "Alibaba",
+   "country": "China",
+   "accessibility_group": "Other",
+   "eci": 143.96,
+   "ci_low": 142.05,
+   "ci_high": 145.84,
+   "eci_date": "2026-02-25"
   },
   {
    "model": "GLM-4.7",
@@ -1713,9 +1732,9 @@
    "organization": "Z.ai (Zhipu AI)",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 143.39,
-   "ci_low": 141.54,
-   "ci_high": 145.26,
+   "eci": 143.42,
+   "ci_low": 141.51,
+   "ci_high": 145.31,
    "eci_date": "2025-12-22"
   },
   {
@@ -1724,9 +1743,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 143.31,
-   "ci_low": 141.5,
-   "ci_high": 145.11,
+   "eci": 143.35,
+   "ci_low": 141.54,
+   "ci_high": 145.14,
    "eci_date": "2025-07-25"
   },
   {
@@ -1736,8 +1755,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 142.78,
-   "ci_low": 141.26,
-   "ci_high": 144.25,
+   "ci_low": 141.19,
+   "ci_high": 144.33,
    "eci_date": "2025-05-22"
   },
   {
@@ -1746,9 +1765,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 142.48,
-   "ci_low": 140.44,
-   "ci_high": 144.38,
+   "eci": 142.44,
+   "ci_low": 140.51,
+   "ci_high": 144.34,
    "eci_date": "2025-09-24"
   },
   {
@@ -1757,9 +1776,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 142.04,
-   "ci_low": 140.38,
-   "ci_high": 143.62,
+   "eci": 142.09,
+   "ci_low": 140.43,
+   "ci_high": 143.68,
    "eci_date": "2025-10-15"
   },
   {
@@ -1768,9 +1787,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 141.96,
-   "ci_low": 139.29,
-   "ci_high": 144.55,
+   "eci": 141.99,
+   "ci_low": 139.24,
+   "ci_high": 144.59,
    "eci_date": "2025-09-25"
   },
   {
@@ -1779,9 +1798,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 141.85,
-   "ci_low": 140.34,
-   "ci_high": 143.29,
+   "eci": 141.86,
+   "ci_low": 140.41,
+   "ci_high": 143.31,
    "eci_date": "2025-05-22"
   },
   {
@@ -1790,9 +1809,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 141.78,
-   "ci_low": 139.6,
-   "ci_high": 144.06,
+   "eci": 141.77,
+   "ci_low": 139.53,
+   "ci_high": 144.03,
    "eci_date": "2026-04-02"
   },
   {
@@ -1801,21 +1820,10 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 141.59,
-   "ci_low": 139.47,
-   "ci_high": 143.61,
+   "eci": 141.56,
+   "ci_low": 139.43,
+   "ci_high": 143.64,
    "eci_date": "2025-05-20"
-  },
-  {
-   "model": "Kimi K2 (Jul 2025)",
-   "display_name": "Kimi K2 (Jul 2025)",
-   "organization": "Moonshot",
-   "country": "China",
-   "accessibility_group": "Open weights",
-   "eci": 141.28,
-   "ci_low": 138.39,
-   "ci_high": 144.11,
-   "eci_date": "2025-07-12"
   },
   {
    "model": "o1",
@@ -1824,9 +1832,20 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 141.24,
-   "ci_low": 139.58,
-   "ci_high": 142.81,
+   "ci_low": 139.6,
+   "ci_high": 142.84,
    "eci_date": "2024-12-17"
+  },
+  {
+   "model": "Kimi K2 (Jul 2025)",
+   "display_name": "Kimi K2 (Jul 2025)",
+   "organization": "Moonshot",
+   "country": "China",
+   "accessibility_group": "Open weights",
+   "eci": 141.19,
+   "ci_low": 138.15,
+   "ci_high": 144.12,
+   "eci_date": "2025-07-12"
   },
   {
    "model": "Claude 3.7 Sonnet",
@@ -1834,9 +1853,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 141.04,
-   "ci_low": 139.47,
-   "ci_high": 142.51,
+   "eci": 141.06,
+   "ci_low": 139.45,
+   "ci_high": 142.59,
    "eci_date": "2025-02-24"
   },
   {
@@ -1845,21 +1864,10 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 140.88,
-   "ci_low": 137.66,
-   "ci_high": 143.97,
+   "eci": 140.9,
+   "ci_low": 137.67,
+   "ci_high": 144.02,
    "eci_date": "2025-08-21"
-  },
-  {
-   "model": "Gemini 2.5 Flash (Apr 2025)",
-   "display_name": "Gemini 2.5 Flash (Apr 2025)",
-   "organization": "Google DeepMind",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 140.79,
-   "ci_low": 138.47,
-   "ci_high": 142.91,
-   "eci_date": "2025-04-17"
   },
   {
    "model": "Gemini 2.5 Flash (Jun 2025)",
@@ -1867,9 +1875,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 140.79,
-   "ci_low": 138.38,
-   "ci_high": 143.05,
+   "eci": 140.86,
+   "ci_low": 138.45,
+   "ci_high": 143.19,
    "eci_date": "2025-06-17"
   },
   {
@@ -1878,10 +1886,21 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 140.78,
-   "ci_low": 139.16,
-   "ci_high": 142.37,
+   "eci": 140.81,
+   "ci_low": 139.11,
+   "ci_high": 142.39,
    "eci_date": "2025-01-31"
+  },
+  {
+   "model": "Gemini 2.5 Flash (Apr 2025)",
+   "display_name": "Gemini 2.5 Flash (Apr 2025)",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 140.76,
+   "ci_low": 138.46,
+   "ci_high": 142.97,
+   "eci_date": "2025-04-17"
   },
   {
    "model": "DeepSeek-R1 (May 2025)",
@@ -1889,9 +1908,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 140.76,
-   "ci_low": 139.01,
-   "ci_high": 142.45,
+   "eci": 140.75,
+   "ci_low": 138.95,
+   "ci_high": 142.46,
    "eci_date": "2025-05-28"
   },
   {
@@ -1901,8 +1920,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 140.6,
-   "ci_low": 138.24,
-   "ci_high": 142.96,
+   "ci_low": 138.28,
+   "ci_high": 142.9,
    "eci_date": "2025-05-06"
   },
   {
@@ -1911,9 +1930,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 140.27,
-   "ci_low": 138.44,
-   "ci_high": 142.04,
+   "eci": 140.29,
+   "ci_low": 138.33,
+   "ci_high": 142.07,
    "eci_date": "2025-08-05"
   },
   {
@@ -1922,9 +1941,9 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Open weights",
-   "eci": 140.23,
-   "ci_low": 137.38,
-   "ci_high": 142.91,
+   "eci": 140.27,
+   "ci_low": 137.37,
+   "ci_high": 142.98,
    "eci_date": "2026-04-28"
   },
   {
@@ -1933,9 +1952,9 @@
    "organization": "xAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 139.98,
-   "ci_low": 138.17,
-   "ci_high": 141.7,
+   "eci": 140,
+   "ci_low": 138.24,
+   "ci_high": 141.72,
    "eci_date": "2025-06-24"
   },
   {
@@ -1944,9 +1963,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 139.64,
-   "ci_low": 137.49,
-   "ci_high": 141.78,
+   "eci": 139.63,
+   "ci_low": 137.47,
+   "ci_high": 141.7,
    "eci_date": "2026-02-24"
   },
   {
@@ -1955,9 +1974,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 139.33,
-   "ci_low": 137.48,
-   "ci_high": 141.05,
+   "eci": 139.32,
+   "ci_low": 137.4,
+   "ci_high": 141.11,
    "eci_date": "2025-08-07"
   },
   {
@@ -1966,9 +1985,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 138.61,
-   "ci_low": 136.77,
-   "ci_high": 140.34,
+   "eci": 138.63,
+   "ci_low": 136.76,
+   "ci_high": 140.37,
    "eci_date": "2025-01-20"
   },
   {
@@ -1977,9 +1996,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 138.51,
-   "ci_low": 136.1,
-   "ci_high": 140.91,
+   "eci": 138.53,
+   "ci_low": 136.09,
+   "ci_high": 141.01,
    "eci_date": "2025-07-30"
   },
   {
@@ -1988,9 +2007,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 138.44,
-   "ci_low": 136.17,
-   "ci_high": 140.7,
+   "eci": 138.45,
+   "ci_low": 136.15,
+   "ci_high": 140.71,
    "eci_date": "2025-04-28"
   },
   {
@@ -1999,9 +2018,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 138,
-   "ci_low": 135.57,
-   "ci_high": 140.27,
+   "eci": 138.05,
+   "ci_low": 135.8,
+   "ci_high": 140.18,
    "eci_date": "2025-07-25"
   },
   {
@@ -2010,9 +2029,9 @@
    "organization": "xAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 137.64,
-   "ci_low": 135.74,
-   "ci_high": 139.36,
+   "eci": 137.68,
+   "ci_low": 135.84,
+   "ci_high": 139.45,
    "eci_date": "2025-04-09"
   },
   {
@@ -2021,9 +2040,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 137,
-   "ci_low": 134.59,
-   "ci_high": 139.28,
+   "eci": 137.02,
+   "ci_low": 134.74,
+   "ci_high": 139.2,
    "eci_date": "2025-04-29"
   },
   {
@@ -2032,9 +2051,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 136.63,
-   "ci_low": 134.02,
-   "ci_high": 139.24,
+   "eci": 136.64,
+   "ci_low": 134.1,
+   "ci_high": 139.18,
    "eci_date": "2025-03-05"
   },
   {
@@ -2044,8 +2063,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 136.5,
-   "ci_low": 134.47,
-   "ci_high": 138.44,
+   "ci_low": 134.46,
+   "ci_high": 138.48,
    "eci_date": "2025-02-27"
   },
   {
@@ -2054,9 +2073,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 136.29,
-   "ci_low": 133.63,
-   "ci_high": 138.76,
+   "eci": 136.28,
+   "ci_low": 133.73,
+   "ci_high": 138.66,
    "eci_date": "2025-04-29"
   },
   {
@@ -2066,8 +2085,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 136.21,
-   "ci_low": 134.34,
-   "ci_high": 138.02,
+   "ci_low": 134.28,
+   "ci_high": 137.98,
    "eci_date": "2025-04-14"
   },
   {
@@ -2076,9 +2095,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 135.51,
-   "ci_low": 132.85,
-   "ci_high": 138.12,
+   "eci": 135.49,
+   "ci_low": 132.82,
+   "ci_high": 138.05,
    "eci_date": "2025-02-05"
   },
   {
@@ -2087,9 +2106,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 135.33,
-   "ci_low": 133.16,
-   "ci_high": 137.34,
+   "eci": 135.34,
+   "ci_low": 133.23,
+   "ci_high": 137.33,
    "eci_date": "2024-09-12"
   },
   {
@@ -2098,9 +2117,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 135.32,
-   "ci_low": 133.2,
-   "ci_high": 137.29,
+   "eci": 135.34,
+   "ci_low": 133.21,
+   "ci_high": 137.36,
    "eci_date": "2025-03-24"
   },
   {
@@ -2109,9 +2128,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 135.11,
-   "ci_low": 132.6,
-   "ci_high": 137.43,
+   "eci": 135.13,
+   "ci_low": 132.61,
+   "ci_high": 137.47,
    "eci_date": "2025-08-05"
   },
   {
@@ -2121,8 +2140,8 @@
    "country": "China",
    "accessibility_group": "Open weights",
    "eci": 135,
-   "ci_low": 132.16,
-   "ci_high": 137.7,
+   "ci_low": 132.26,
+   "ci_high": 137.66,
    "eci_date": "2025-07-29"
   },
   {
@@ -2131,9 +2150,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 134.43,
-   "ci_low": 132.33,
-   "ci_high": 136.31,
+   "eci": 134.46,
+   "ci_low": 132.4,
+   "ci_high": 136.39,
    "eci_date": "2025-04-14"
   },
   {
@@ -2142,9 +2161,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 134.39,
+   "eci": 134.45,
    "ci_low": 131.8,
-   "ci_high": 136.89,
+   "ci_high": 136.98,
    "eci_date": "2025-04-29"
   },
   {
@@ -2154,8 +2173,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 134.09,
-   "ci_low": 131.95,
-   "ci_high": 136.15,
+   "ci_low": 131.78,
+   "ci_high": 136.24,
    "eci_date": "2025-02-05"
   },
   {
@@ -2164,8 +2183,8 @@
    "organization": "Google DeepMind,Google",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 133.85,
-   "ci_low": 131.02,
+   "eci": 133.87,
+   "ci_low": 131.11,
    "ci_high": 136.46,
    "eci_date": "2025-01-21"
   },
@@ -2175,9 +2194,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 133.55,
-   "ci_low": 131.13,
-   "ci_high": 135.78,
+   "eci": 133.56,
+   "ci_low": 131.1,
+   "ci_high": 135.83,
    "eci_date": "2024-09-12"
   },
   {
@@ -2186,9 +2205,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 133.23,
-   "ci_low": 130.97,
-   "ci_high": 135.38,
+   "eci": 133.21,
+   "ci_low": 131.06,
+   "ci_high": 135.3,
    "eci_date": "2024-10-22"
   },
   {
@@ -2197,9 +2216,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 133.08,
-   "ci_low": 129.32,
-   "ci_high": 136.57,
+   "eci": 133.15,
+   "ci_low": 129.36,
+   "ci_high": 136.75,
    "eci_date": "2025-06-17"
   },
   {
@@ -2208,9 +2227,9 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Closed weights",
-   "eci": 132.92,
-   "ci_low": 130.53,
-   "ci_high": 135.17,
+   "eci": 132.91,
+   "ci_low": 130.36,
+   "ci_high": 135.23,
    "eci_date": "2025-05-07"
   },
   {
@@ -2219,9 +2238,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 132.37,
-   "ci_low": 129.44,
-   "ci_high": 135.11,
+   "eci": 132.38,
+   "ci_low": 129.49,
+   "ci_high": 134.96,
    "eci_date": "2025-04-28"
   },
   {
@@ -2230,9 +2249,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 132.32,
-   "ci_low": 130.02,
-   "ci_high": 134.43,
+   "eci": 132.33,
+   "ci_low": 130.07,
+   "ci_high": 134.45,
    "eci_date": "2025-04-06"
   },
   {
@@ -2241,9 +2260,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 131.68,
-   "ci_low": 129.15,
-   "ci_high": 134.01,
+   "eci": 131.67,
+   "ci_low": 129.16,
+   "ci_high": 133.98,
    "eci_date": "2024-12-26"
   },
   {
@@ -2252,9 +2271,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Closed weights",
-   "eci": 131.23,
-   "ci_low": 128.52,
-   "ci_high": 133.6,
+   "eci": 131.25,
+   "ci_low": 128.65,
+   "ci_high": 133.61,
    "eci_date": "2025-01-25"
   },
   {
@@ -2263,9 +2282,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 130.58,
-   "ci_low": 128,
-   "ci_high": 132.98,
+   "eci": 130.59,
+   "ci_low": 127.99,
+   "ci_high": 133,
    "eci_date": "2024-09-24"
   },
   {
@@ -2286,8 +2305,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 129.84,
-   "ci_low": 127.07,
-   "ci_high": 132.3,
+   "ci_low": 127.15,
+   "ci_high": 132.29,
    "eci_date": "2024-12-12"
   },
   {
@@ -2296,9 +2315,9 @@
    "organization": "Microsoft Research",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 129.35,
-   "ci_low": 126.48,
-   "ci_high": 132.06,
+   "eci": 129.36,
+   "ci_low": 126.39,
+   "ci_high": 132.04,
    "eci_date": "2024-12-12"
   },
   {
@@ -2308,8 +2327,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 128.78,
-   "ci_low": 126.16,
-   "ci_high": 131.22,
+   "ci_low": 126.17,
+   "ci_high": 131.16,
    "eci_date": "2024-11-20"
   },
   {
@@ -2318,9 +2337,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 128.16,
-   "ci_low": 125.45,
-   "ci_high": 130.61,
+   "eci": 128.14,
+   "ci_low": 125.4,
+   "ci_high": 130.6,
    "eci_date": "2024-05-13"
   },
   {
@@ -2330,8 +2349,8 @@
    "country": "United States of America",
    "accessibility_group": "Open weights",
    "eci": 127.97,
-   "ci_low": 125.28,
-   "ci_high": 130.53,
+   "ci_low": 125.25,
+   "ci_high": 130.46,
    "eci_date": "2024-07-23"
   },
   {
@@ -2340,9 +2359,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 127.85,
-   "ci_low": 125.06,
-   "ci_high": 130.45,
+   "eci": 127.82,
+   "ci_low": 125.01,
+   "ci_high": 130.26,
    "eci_date": "2025-04-05"
   },
   {
@@ -2352,8 +2371,8 @@
    "country": "United States of America",
    "accessibility_group": "Open weights",
    "eci": 127.76,
-   "ci_low": 124.87,
-   "ci_high": 130.39,
+   "ci_low": 124.8,
+   "ci_high": 130.42,
    "eci_date": "2025-03-12"
   },
   {
@@ -2362,9 +2381,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 127.34,
-   "ci_low": 124.61,
-   "ci_high": 129.85,
+   "eci": 127.33,
+   "ci_low": 124.56,
+   "ci_high": 129.92,
    "eci_date": "2024-09-19"
   },
   {
@@ -2373,9 +2392,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 127.22,
-   "ci_low": 124.31,
-   "ci_high": 129.88,
+   "eci": 127.24,
+   "ci_low": 124.5,
+   "ci_high": 129.81,
    "eci_date": "2024-08-06"
   },
   {
@@ -2384,9 +2403,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 127.11,
-   "ci_low": 124.07,
-   "ci_high": 129.83,
+   "eci": 127.16,
+   "ci_low": 124.2,
+   "ci_high": 129.8,
    "eci_date": "2024-09-24"
   },
   {
@@ -2395,9 +2414,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 127.08,
-   "ci_low": 124.22,
-   "ci_high": 129.7,
+   "eci": 127.07,
+   "ci_low": 124.26,
+   "ci_high": 129.71,
    "eci_date": "2025-04-14"
   },
   {
@@ -2406,9 +2425,9 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Open weights",
-   "eci": 126.53,
-   "ci_low": 123.45,
-   "ci_high": 129.25,
+   "eci": 126.54,
+   "ci_low": 123.52,
+   "ci_high": 129.38,
    "eci_date": "2024-07-24"
   },
   {
@@ -2418,8 +2437,8 @@
    "country": "United States of America",
    "accessibility_group": "Open weights",
    "eci": 126.27,
-   "ci_low": 123.33,
-   "ci_high": 128.9,
+   "ci_low": 123.38,
+   "ci_high": 128.82,
    "eci_date": "2024-12-06"
   },
   {
@@ -2429,8 +2448,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 125.95,
-   "ci_low": 123,
-   "ci_high": 128.66,
+   "ci_low": 122.95,
+   "ci_high": 128.63,
    "eci_date": "2024-04-09"
   },
   {
@@ -2439,9 +2458,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 125.69,
-   "ci_low": 122.73,
-   "ci_high": 128.39,
+   "eci": 125.71,
+   "ci_low": 122.91,
+   "ci_high": 128.34,
    "eci_date": "2024-02-29"
   },
   {
@@ -2450,9 +2469,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 125.55,
-   "ci_low": 122.37,
-   "ci_high": 128.39,
+   "eci": 125.52,
+   "ci_low": 122.45,
+   "ci_high": 128.37,
    "eci_date": "2024-05-14"
   },
   {
@@ -2461,21 +2480,10 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 124.86,
-   "ci_low": 121.8,
-   "ci_high": 127.74,
+   "eci": 124.87,
+   "ci_low": 121.7,
+   "ci_high": 127.72,
    "eci_date": "2024-01-25"
-  },
-  {
-   "model": "Claude 3.5 Haiku",
-   "display_name": "Claude 3.5 Haiku",
-   "organization": "Anthropic",
-   "country": "United States of America",
-   "accessibility_group": "Closed weights",
-   "eci": 124.81,
-   "ci_low": 121.74,
-   "ci_high": 127.63,
-   "eci_date": "2024-10-22"
   },
   {
    "model": "Llama 3.1-70B",
@@ -2483,10 +2491,21 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 124.8,
-   "ci_low": 121.79,
-   "ci_high": 127.56,
+   "eci": 124.81,
+   "ci_low": 121.81,
+   "ci_high": 127.54,
    "eci_date": "2024-07-23"
+  },
+  {
+   "model": "Claude 3.5 Haiku",
+   "display_name": "Claude 3.5 Haiku",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "accessibility_group": "Closed weights",
+   "eci": 124.79,
+   "ci_low": 121.73,
+   "ci_high": 127.55,
+   "eci_date": "2024-10-22"
   },
   {
    "model": "GPT-4o mini",
@@ -2494,9 +2513,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 124,
-   "ci_low": 120.91,
-   "ci_high": 126.75,
+   "eci": 123.98,
+   "ci_low": 120.74,
+   "ci_high": 126.93,
    "eci_date": "2024-07-18"
   },
   {
@@ -2505,9 +2524,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 123.01,
+   "eci": 123,
    "ci_low": 119.35,
-   "ci_high": 126.25,
+   "ci_high": 126.32,
    "eci_date": "2024-09-24"
   },
   {
@@ -2516,9 +2535,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 122.5,
-   "ci_low": 118.96,
-   "ci_high": 125.65,
+   "eci": 122.51,
+   "ci_low": 119.05,
+   "ci_high": 125.68,
    "eci_date": "2024-06-07"
   },
   {
@@ -2527,9 +2546,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 121.62,
-   "ci_low": 117.95,
-   "ci_high": 125,
+   "eci": 121.6,
+   "ci_low": 117.97,
+   "ci_high": 124.88,
    "eci_date": "2023-03-14"
   },
   {
@@ -2538,9 +2557,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 121.55,
-   "ci_low": 117.95,
-   "ci_high": 124.85,
+   "eci": 121.56,
+   "ci_low": 117.91,
+   "ci_high": 124.84,
    "eci_date": "2024-04-18"
   },
   {
@@ -2549,9 +2568,9 @@
    "organization": "DeepSeek",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 120.89,
-   "ci_low": 114.46,
-   "ci_high": 127.46,
+   "eci": 120.96,
+   "ci_low": 114.11,
+   "ci_high": 127.81,
    "eci_date": "2024-05-07"
   },
   {
@@ -2561,8 +2580,8 @@
    "country": "United States of America",
    "accessibility_group": "Closed weights",
    "eci": 120.79,
-   "ci_low": 116.99,
-   "ci_high": 124.15,
+   "ci_low": 117.01,
+   "ci_high": 124.17,
    "eci_date": "2024-05-23"
   },
   {
@@ -2571,9 +2590,9 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Closed weights",
-   "eci": 120.09,
-   "ci_low": 116.04,
-   "ci_high": 123.58,
+   "eci": 120.14,
+   "ci_low": 116.19,
+   "ci_high": 123.61,
    "eci_date": "2024-02-26"
   },
   {
@@ -2582,9 +2601,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 119.93,
-   "ci_low": 116.36,
-   "ci_high": 123.3,
+   "eci": 119.86,
+   "ci_low": 116.17,
+   "ci_high": 123.15,
    "eci_date": "2023-06-13"
   },
   {
@@ -2593,9 +2612,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 119.89,
-   "ci_low": 116.07,
-   "ci_high": 123.35,
+   "eci": 119.85,
+   "ci_low": 115.84,
+   "ci_high": 123.38,
    "eci_date": "2024-02-29"
   },
   {
@@ -2604,9 +2623,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 118.98,
-   "ci_low": 110.75,
-   "ci_high": 127.24,
+   "eci": 118.99,
+   "ci_low": 110.32,
+   "ci_high": 127.56,
    "eci_date": "2024-09-18"
   },
   {
@@ -2615,9 +2634,9 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Open weights",
-   "eci": 118.87,
-   "ci_low": 114.72,
-   "ci_high": 122.55,
+   "eci": 118.85,
+   "ci_low": 114.83,
+   "ci_high": 122.44,
    "eci_date": "2024-04-17"
   },
   {
@@ -2626,9 +2645,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 118.85,
-   "ci_low": 114.9,
-   "ci_high": 122.46,
+   "eci": 118.84,
+   "ci_low": 114.74,
+   "ci_high": 122.47,
    "eci_date": "2024-06-24"
   },
   {
@@ -2637,9 +2656,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 117.99,
-   "ci_low": 114.1,
-   "ci_high": 121.49,
+   "eci": 117.96,
+   "ci_low": 113.87,
+   "ci_high": 121.7,
    "eci_date": "2024-03-07"
   },
   {
@@ -2648,9 +2667,9 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 117.43,
-   "ci_low": 113.26,
-   "ci_high": 121.26,
+   "eci": 117.45,
+   "ci_low": 113.44,
+   "ci_high": 121.3,
    "eci_date": "2023-07-11"
   },
   {
@@ -2659,9 +2678,9 @@
    "organization": "Microsoft",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 116.5,
-   "ci_low": 110.95,
-   "ci_high": 121.87,
+   "eci": 116.39,
+   "ci_low": 110.89,
+   "ci_high": 121.69,
    "eci_date": "2024-04-23"
   },
   {
@@ -2670,21 +2689,10 @@
    "organization": "Anthropic",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 114.46,
-   "ci_low": 108,
-   "ci_high": 120.28,
+   "eci": 114.37,
+   "ci_low": 107.85,
+   "ci_high": 120.35,
    "eci_date": "2023-08-09"
-  },
-  {
-   "model": "PaLM 2-L",
-   "display_name": "PaLM 2-L",
-   "organization": "unknown",
-   "country": null,
-   "accessibility_group": "Other",
-   "eci": 114.28,
-   "ci_low": 99.58,
-   "ci_high": 130.42,
-   "eci_date": "2023-05-17"
   },
   {
    "model": "phi-3-medium 14B",
@@ -2692,9 +2700,9 @@
    "organization": "Microsoft",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 114.27,
+   "eci": 114.24,
    "ci_low": 109.56,
-   "ci_high": 118.46,
+   "ci_high": 118.45,
    "eci_date": "2024-04-23"
   },
   {
@@ -2703,9 +2711,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 114.16,
-   "ci_low": 105.69,
-   "ci_high": 122.17,
+   "eci": 114.05,
+   "ci_low": 105.52,
+   "ci_high": 122.36,
    "eci_date": "2024-09-18"
   },
   {
@@ -2714,10 +2722,21 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Open weights",
-   "eci": 114.05,
-   "ci_low": 109.29,
-   "ci_high": 118.3,
+   "eci": 113.98,
+   "ci_low": 108.97,
+   "ci_high": 118.37,
    "eci_date": "2024-07-18"
+  },
+  {
+   "model": "PaLM 2-L",
+   "display_name": "PaLM 2-L",
+   "organization": "unknown",
+   "country": null,
+   "accessibility_group": "Other",
+   "eci": 113.86,
+   "ci_low": 99.6,
+   "ci_high": 129.28,
+   "eci_date": "2023-05-17"
   },
   {
    "model": "Mixtral 8x7B",
@@ -2725,9 +2744,9 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Open weights",
-   "eci": 113.44,
-   "ci_low": 108.8,
-   "ci_high": 117.62,
+   "eci": 113.41,
+   "ci_low": 108.85,
+   "ci_high": 117.57,
    "eci_date": "2023-12-11"
   },
   {
@@ -2736,9 +2755,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 113.06,
-   "ci_low": 108.25,
-   "ci_high": 117.32,
+   "eci": 113.03,
+   "ci_low": 108.26,
+   "ci_high": 117.33,
    "eci_date": "2024-01-25"
   },
   {
@@ -2747,9 +2766,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 112.84,
-   "ci_low": 107.77,
-   "ci_high": 117.4,
+   "eci": 112.79,
+   "ci_low": 107.84,
+   "ci_high": 117.21,
    "eci_date": "2023-11-06"
   },
   {
@@ -2758,9 +2777,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 112.57,
-   "ci_low": 107.16,
-   "ci_high": 117.34,
+   "eci": 112.56,
+   "ci_low": 107.23,
+   "ci_high": 117.15,
    "eci_date": "2024-06-24"
   },
   {
@@ -2769,9 +2788,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 111.06,
-   "ci_low": 105.7,
-   "ci_high": 115.77,
+   "eci": 111.07,
+   "ci_low": 105.65,
+   "ci_high": 115.73,
    "eci_date": "2024-07-23"
   },
   {
@@ -2780,9 +2799,9 @@
    "organization": "Microsoft",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 110.88,
-   "ci_low": 104.72,
-   "ci_high": 116.33,
+   "eci": 110.82,
+   "ci_low": 104.82,
+   "ci_high": 116.44,
    "eci_date": "2024-04-23"
   },
   {
@@ -2791,9 +2810,9 @@
    "organization": "Stability AI",
    "country": "United Kingdom",
    "accessibility_group": "Open weights",
-   "eci": 109.79,
-   "ci_low": 102.37,
-   "ci_high": 116.53,
+   "eci": 109.86,
+   "ci_low": 102.74,
+   "ci_high": 116.4,
    "eci_date": "2023-07-20"
   },
   {
@@ -2802,9 +2821,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 109.42,
-   "ci_low": 104.24,
-   "ci_high": 114.1,
+   "eci": 109.33,
+   "ci_low": 104.18,
+   "ci_high": 113.94,
    "eci_date": "2024-04-18"
   },
   {
@@ -2813,9 +2832,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 108.05,
-   "ci_low": 99.09,
-   "ci_high": 116.56,
+   "eci": 107.71,
+   "ci_low": 98.42,
+   "ci_high": 116.06,
    "eci_date": "2024-09-18"
   },
   {
@@ -2824,9 +2843,9 @@
    "organization": "Technology Innovation Institute",
    "country": "United Arab Emirates",
    "accessibility_group": "Open weights",
-   "eci": 107.46,
-   "ci_low": 99.24,
-   "ci_high": 115.08,
+   "eci": 107.36,
+   "ci_low": 98.61,
+   "ci_high": 115.4,
    "eci_date": "2023-09-06"
   },
   {
@@ -2835,9 +2854,9 @@
    "organization": "OpenAI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 106.54,
-   "ci_low": 98.61,
-   "ci_high": 113.63,
+   "eci": 106.41,
+   "ci_low": 98.28,
+   "ci_high": 113.54,
    "eci_date": "2023-06-13"
   },
   {
@@ -2846,9 +2865,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 106.19,
-   "ci_low": 100.57,
-   "ci_high": 111.25,
+   "eci": 106.07,
+   "ci_low": 100.18,
+   "ci_high": 111.32,
    "eci_date": "2023-07-18"
   },
   {
@@ -2857,9 +2876,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 103.76,
-   "ci_low": 96.49,
-   "ci_high": 110.08,
+   "eci": 103.68,
+   "ci_low": 96.24,
+   "ci_high": 110.2,
    "eci_date": "2024-02-21"
   },
   {
@@ -2868,9 +2887,9 @@
    "organization": "Mistral AI",
    "country": "France",
    "accessibility_group": "Open weights",
-   "eci": 103.44,
-   "ci_low": 95.99,
-   "ci_high": 110.06,
+   "eci": 103.29,
+   "ci_low": 96.07,
+   "ci_high": 109.83,
    "eci_date": "2023-09-27"
   },
   {
@@ -2879,9 +2898,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 102.94,
-   "ci_low": 92.01,
-   "ci_high": 112.53,
+   "eci": 102.56,
+   "ci_low": 91.99,
+   "ci_high": 112.15,
    "eci_date": "2024-03-01"
   },
   {
@@ -2890,9 +2909,9 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 102.45,
-   "ci_low": 93.95,
-   "ci_high": 109.84,
+   "eci": 102.25,
+   "ci_low": 94.07,
+   "ci_high": 109.68,
    "eci_date": "2023-09-24"
   },
   {
@@ -2901,9 +2920,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 102.15,
-   "ci_low": 94.3,
-   "ci_high": 109.16,
+   "eci": 101.98,
+   "ci_low": 94.08,
+   "ci_high": 109.13,
    "eci_date": "2023-02-24"
   },
   {
@@ -2912,9 +2931,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 100.3,
-   "ci_low": 90.04,
-   "ci_high": 109,
+   "eci": 100.01,
+   "ci_low": 90.05,
+   "ci_high": 109.16,
    "eci_date": "2024-06-13"
   },
   {
@@ -2923,9 +2942,9 @@
    "organization": "Technology Innovation Institute",
    "country": "United Arab Emirates",
    "accessibility_group": "Open weights",
-   "eci": 100.02,
-   "ci_low": 89.83,
-   "ci_high": 109.21,
+   "eci": 99.91,
+   "ci_low": 89.37,
+   "ci_high": 109.24,
    "eci_date": "2024-05-09"
   },
   {
@@ -2934,9 +2953,9 @@
    "organization": "Nvidia",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 100,
-   "ci_low": 91.31,
-   "ci_high": 107.6,
+   "eci": 99.77,
+   "ci_low": 90.79,
+   "ci_high": 107.67,
    "eci_date": "2024-02-26"
   },
   {
@@ -2945,9 +2964,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 99.63,
-   "ci_low": 90.39,
-   "ci_high": 108.1,
+   "eci": 99.42,
+   "ci_low": 90.11,
+   "ci_high": 107.55,
    "eci_date": "2023-09-18"
   },
   {
@@ -2956,9 +2975,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 98.78,
-   "ci_low": 86.9,
-   "ci_high": 109.77,
+   "eci": 98.56,
+   "ci_low": 86.41,
+   "ci_high": 110.08,
    "eci_date": "2023-05-17"
   },
   {
@@ -2967,9 +2986,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 97.89,
-   "ci_low": 84.23,
-   "ci_high": 109.54,
+   "eci": 97.5,
+   "ci_low": 84.04,
+   "ci_high": 109.29,
    "eci_date": "2024-09-18"
   },
   {
@@ -2978,9 +2997,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 97.41,
-   "ci_low": 88.7,
-   "ci_high": 104.95,
+   "eci": 97.07,
+   "ci_low": 87.78,
+   "ci_high": 105,
    "eci_date": "2023-02-24"
   },
   {
@@ -2989,9 +3008,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 97.32,
-   "ci_low": 88.91,
-   "ci_high": 104.65,
+   "eci": 97.02,
+   "ci_low": 88.18,
+   "ci_high": 104.81,
    "eci_date": "2023-07-18"
   },
   {
@@ -3000,9 +3019,9 @@
    "organization": "Microsoft",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 97.15,
-   "ci_low": 87.95,
-   "ci_high": 104.99,
+   "eci": 96.78,
+   "ci_low": 87.5,
+   "ci_high": 104.77,
    "eci_date": "2023-12-12"
   },
   {
@@ -3011,9 +3030,9 @@
    "organization": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 97.07,
-   "ci_low": 86.01,
-   "ci_high": 106.39,
+   "eci": 96.6,
+   "ci_low": 85.82,
+   "ci_high": 106.03,
    "eci_date": "2024-02-20"
   },
   {
@@ -3022,9 +3041,9 @@
    "organization": "01.AI",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 95.29,
-   "ci_low": 85.57,
-   "ci_high": 103.66,
+   "eci": 94.93,
+   "ci_low": 85,
+   "ci_high": 103.65,
    "eci_date": "2023-11-22"
   },
   {
@@ -3033,9 +3052,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Closed weights",
-   "eci": 94.92,
-   "ci_low": 85.71,
-   "ci_high": 102.89,
+   "eci": 94.63,
+   "ci_low": 85.1,
+   "ci_high": 102.95,
    "eci_date": "2023-07-18"
   },
   {
@@ -3044,9 +3063,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 94.72,
-   "ci_low": 82.38,
-   "ci_high": 106.2,
+   "eci": 94.47,
+   "ci_low": 81.86,
+   "ci_high": 106.4,
    "eci_date": "2023-05-17"
   },
   {
@@ -3055,9 +3074,9 @@
    "organization": "Baichuan",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 92.89,
-   "ci_low": 83.1,
-   "ci_high": 101.52,
+   "eci": 92.53,
+   "ci_low": 82.14,
+   "ci_high": 101.46,
    "eci_date": "2023-09-06"
   },
   {
@@ -3066,21 +3085,10 @@
    "organization": "Technology Innovation Institute",
    "country": "United Arab Emirates",
    "accessibility_group": "Open weights",
-   "eci": 91.76,
-   "ci_low": 81.64,
-   "ci_high": 100.25,
+   "eci": 91.56,
+   "ci_low": 81.52,
+   "ci_high": 100.71,
    "eci_date": "2023-05-25"
-  },
-  {
-   "model": "Qwen2.5-Coder (1.5B)",
-   "display_name": "Qwen2.5-Coder (1.5B)",
-   "organization": "Alibaba",
-   "country": "China",
-   "accessibility_group": "Open weights",
-   "eci": 90.36,
-   "ci_low": 77.83,
-   "ci_high": 100.77,
-   "eci_date": "2024-09-18"
   },
   {
    "model": "Qwen-7B",
@@ -3088,21 +3096,21 @@
    "organization": "Alibaba",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 90.22,
-   "ci_low": 79.86,
-   "ci_high": 99.12,
+   "eci": 89.87,
+   "ci_low": 79,
+   "ci_high": 99.32,
    "eci_date": "2023-09-28"
   },
   {
-   "model": "MPT-30B",
-   "display_name": "MPT-30B",
-   "organization": "MosaicML",
-   "country": "United States of America",
+   "model": "Qwen2.5-Coder (1.5B)",
+   "display_name": "Qwen2.5-Coder (1.5B)",
+   "organization": "Alibaba",
+   "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 86.54,
-   "ci_low": 75.72,
-   "ci_high": 96.05,
-   "eci_date": "2023-06-22"
+   "eci": 89.86,
+   "ci_low": 77.07,
+   "ci_high": 100.29,
+   "eci_date": "2024-09-18"
   },
   {
    "model": "LLaMA-13B",
@@ -3110,10 +3118,21 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 86.52,
-   "ci_low": 76,
-   "ci_high": 95.83,
+   "eci": 86.12,
+   "ci_low": 74.86,
+   "ci_high": 95.98,
    "eci_date": "2023-02-24"
+  },
+  {
+   "model": "MPT-30B",
+   "display_name": "MPT-30B",
+   "organization": "MosaicML",
+   "country": "United States of America",
+   "accessibility_group": "Open weights",
+   "eci": 86.06,
+   "ci_low": 74.24,
+   "ci_high": 95.88,
+   "eci_date": "2023-06-22"
   },
   {
    "model": "internlm-7b",
@@ -3121,9 +3140,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 85.9,
-   "ci_low": 74.53,
-   "ci_high": 95.79,
+   "eci": 85.54,
+   "ci_low": 73.62,
+   "ci_high": 95.68,
    "eci_date": "2023-07-05"
   },
   {
@@ -3132,9 +3151,9 @@
    "organization": "Baichuan",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 84.87,
-   "ci_low": 72.59,
-   "ci_high": 95.09,
+   "eci": 84.34,
+   "ci_low": 71.9,
+   "ci_high": 95,
    "eci_date": "2023-09-20"
   },
   {
@@ -3143,9 +3162,9 @@
    "organization": "Prime Intellect,Hugging Face,Arcee AI",
    "country": "United States of America",
    "accessibility_group": "Other",
-   "eci": 84.63,
-   "ci_low": 72.58,
-   "ci_high": 94.89,
+   "eci": 84.28,
+   "ci_low": 72.3,
+   "ci_high": 94.93,
    "eci_date": "2024-11-29"
   },
   {
@@ -3154,9 +3173,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 84.61,
-   "ci_low": 73.26,
-   "ci_high": 94.35,
+   "eci": 84.13,
+   "ci_low": 72.37,
+   "ci_high": 94.52,
    "eci_date": "2023-07-18"
   },
   {
@@ -3165,9 +3184,9 @@
    "organization": "Meta AI",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 78.9,
-   "ci_low": 66.18,
-   "ci_high": 89.83,
+   "eci": 78.4,
+   "ci_low": 65.48,
+   "ci_high": 89.69,
    "eci_date": "2023-02-24"
   },
   {
@@ -3176,9 +3195,9 @@
    "organization": "DeepSeek,Peking University",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 77.89,
-   "ci_low": 62.77,
-   "ci_high": 90.45,
+   "eci": 77.45,
+   "ci_low": 62.35,
+   "ci_high": 90.48,
    "eci_date": "2023-11-02"
   },
   {
@@ -3187,9 +3206,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 77.62,
-   "ci_low": 63.55,
-   "ci_high": 89.68,
+   "eci": 77.06,
+   "ci_low": 62.86,
+   "ci_high": 89.66,
    "eci_date": "2023-04-12"
   },
   {
@@ -3198,9 +3217,9 @@
    "organization": "Google DeepMind",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 77.26,
-   "ci_low": 64.33,
-   "ci_high": 88.59,
+   "eci": 76.76,
+   "ci_low": 63.11,
+   "ci_high": 88.83,
    "eci_date": "2024-02-21"
   },
   {
@@ -3209,9 +3228,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 76.51,
-   "ci_low": 60.89,
-   "ci_high": 89.55,
+   "eci": 76.06,
+   "ci_low": 60.25,
+   "ci_high": 89.16,
    "eci_date": "2024-04-15"
   },
   {
@@ -3220,9 +3239,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 75.39,
-   "ci_low": 60.01,
-   "ci_high": 88,
+   "eci": 74.85,
+   "ci_low": 59.84,
+   "ci_high": 87.67,
    "eci_date": "2023-06-24"
   },
   {
@@ -3231,9 +3250,9 @@
    "organization": "MosaicML",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 75.2,
-   "ci_low": 61.65,
-   "ci_high": 86.85,
+   "eci": 74.62,
+   "ci_low": 60.5,
+   "ci_high": 86.75,
    "eci_date": "2023-05-05"
   },
   {
@@ -3242,9 +3261,9 @@
    "organization": "Technology Innovation Institute",
    "country": "United Arab Emirates",
    "accessibility_group": "Open weights",
-   "eci": 74.87,
-   "ci_low": 60.9,
-   "ci_high": 86.61,
+   "eci": 74.37,
+   "ci_low": 60.46,
+   "ci_high": 86.53,
    "eci_date": "2023-04-24"
   },
   {
@@ -3253,9 +3272,9 @@
    "organization": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 74.25,
-   "ci_low": 58.16,
-   "ci_high": 87.77,
+   "eci": 73.62,
+   "ci_low": 56.69,
+   "ci_high": 87.7,
    "eci_date": "2024-02-20"
   },
   {
@@ -3264,9 +3283,9 @@
    "organization": "Salesforce",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 72,
-   "ci_low": 56.44,
-   "ci_high": 85.03,
+   "eci": 71.48,
+   "ci_low": 56.02,
+   "ci_high": 84.77,
    "eci_date": "2023-06-27"
   },
   {
@@ -3275,9 +3294,9 @@
    "organization": "Microsoft",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 70.2,
-   "ci_low": 53.73,
-   "ci_high": 84.39,
+   "eci": 69.67,
+   "ci_low": 53,
+   "ci_high": 84.23,
    "eci_date": "2023-09-11"
   },
   {
@@ -3286,9 +3305,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 70.01,
-   "ci_low": 51.71,
-   "ci_high": 84.6,
+   "eci": 69.17,
+   "ci_low": 50.98,
+   "ci_high": 84.42,
    "eci_date": "2024-09-18"
   },
   {
@@ -3297,9 +3316,9 @@
    "organization": "DeepSeek,Peking University",
    "country": "China",
    "accessibility_group": "Open weights",
-   "eci": 69.34,
-   "ci_low": 52.03,
-   "ci_high": 84.11,
+   "eci": 68.74,
+   "ci_low": 50.78,
+   "ci_high": 83.92,
    "eci_date": "2023-11-02"
   },
   {
@@ -3308,9 +3327,9 @@
    "organization": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 68.52,
-   "ci_low": 50.85,
-   "ci_high": 83.04,
+   "eci": 67.82,
+   "ci_low": 50.37,
+   "ci_high": 83.06,
    "eci_date": "2024-02-22"
   },
   {
@@ -3319,9 +3338,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 66.21,
-   "ci_low": 48.98,
-   "ci_high": 80.64,
+   "eci": 65.74,
+   "ci_low": 48.62,
+   "ci_high": 80.56,
    "eci_date": "2023-06-07"
   },
   {
@@ -3330,9 +3349,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 61.86,
-   "ci_low": 44.23,
-   "ci_high": 76.58,
+   "eci": 61.22,
+   "ci_low": 42.51,
+   "ci_high": 76.85,
    "eci_date": "2023-11-30"
   },
   {
@@ -3341,9 +3360,9 @@
    "organization": "unknown",
    "country": null,
    "accessibility_group": "Other",
-   "eci": 59.79,
-   "ci_low": 40.59,
-   "ci_high": 75.43,
+   "eci": 59.22,
+   "ci_low": 40.4,
+   "ci_high": 75.53,
    "eci_date": "2023-05-04"
   },
   {
@@ -3352,9 +3371,9 @@
    "organization": "Databricks",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 57.93,
-   "ci_low": 38.62,
-   "ci_high": 74.27,
+   "eci": 57.09,
+   "ci_low": 37.17,
+   "ci_high": 74.28,
    "eci_date": "2023-04-11"
   },
   {
@@ -3363,9 +3382,9 @@
    "organization": "Cerebras Systems",
    "country": "United States of America",
    "accessibility_group": "Open weights",
-   "eci": 51.46,
-   "ci_low": 29.61,
-   "ci_high": 69.46,
+   "eci": 50.63,
+   "ci_low": 29.26,
+   "ci_high": 69.35,
    "eci_date": "2023-03-20"
   }
  ]

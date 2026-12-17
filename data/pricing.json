@@ -1,6 +1,6 @@
 {
- "snapshot_at": "2026-12-16T09:36:25+00:00",
- "count": 411,
+ "snapshot_at": "2026-12-17T01:53:49+00:00",
+ "count": 416,
  "items": [
   {
    "model_key": "腾讯元器",
@@ -127,6 +127,68 @@
    "license": "CC BY 4.0",
    "citation": "bge-reranker-v2-m3(硅基流动 SiliconFlow)向量 输入价 ¥0.07/百万 tokens、输出价 未公布(数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/bge-reranker-v2-m3/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/bge-reranker-v2-m3/"
+  },
+  {
+   "model_key": "Coze-2.2-turbo",
+   "slug": "coze-2-2-turbo",
+   "display_name": "Coze-2.2-turbo",
+   "provider_key": "volcengine-ark",
+   "provider_name": "火山引擎方舟",
+   "provider_kind": "official",
+   "vendor": "火山引擎方舟",
+   "modality": "text",
+   "price_unit": "per_1m_tokens",
+   "unit_label": "元/百万 tokens",
+   "currency": "CNY",
+   "entry_price": null,
+   "input_price": null,
+   "output_price": 15,
+   "price_basis": "输入价与输出价分列;上下文分档价见档位表",
+   "is_entry_price": true,
+   "basis_is_floor": true,
+   "tiers": [
+    {
+     "label": "在线推理（低优）·[0, 1024]K",
+     "price": null,
+     "unit_label": "元/百万 tokens",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 7.5,
+     "cache_price": null,
+     "params": null
+    },
+    {
+     "label": "在线推理（常规）·[0, 1024]K",
+     "price": null,
+     "unit_label": "元/百万 tokens",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 15,
+     "cache_price": null,
+     "params": null
+    },
+    {
+     "label": "批量推理·[0, 1024]K",
+     "price": null,
+     "unit_label": "元/百万 tokens",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 7.5,
+     "cache_price": null,
+     "params": null
+    }
+   ],
+   "credit_rate": null,
+   "credit_text": null,
+   "free_tier": null,
+   "is_free": false,
+   "context_window": "1M",
+   "data_as_of": "2026-12-16",
+   "source_url": "https://www.volcengine.com/docs/ark/model-pricing",
+   "source_crawled_at": "2026-12-17T00:49:23.287Z",
+   "license": "CC BY 4.0",
+   "citation": "Coze-2.2-turbo(火山引擎方舟)文本 输入价 未公布、输出价 ¥15/百万 tokens(数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/coze-2-2-turbo/?c=ai)",
+   "page_url": "https://17aitech.com/pricing/model/coze-2-2-turbo/"
   },
   {
    "model_key": "decision-model",
@@ -1978,37 +2040,6 @@
    "page_url": "https://17aitech.com/pricing/model/deepseek-v4-pro/"
   },
   {
-   "model_key": "deepseek-v4-pro-0813",
-   "slug": "deepseek-v4-pro",
-   "display_name": "deepseek-v4-pro",
-   "provider_key": "baidu-ciyuansuo",
-   "provider_name": "词元所·博川科技",
-   "provider_kind": "aggregator",
-   "vendor": "词元所·博川科技",
-   "modality": "text",
-   "price_unit": "per_1m_tokens",
-   "unit_label": "元/百万 tokens",
-   "currency": "CNY",
-   "entry_price": 3.33,
-   "input_price": 3.33,
-   "output_price": 9.99,
-   "price_basis": "输入价与输出价分列;上下文分档价见档位表",
-   "is_entry_price": true,
-   "basis_is_floor": true,
-   "tiers": [],
-   "credit_rate": null,
-   "credit_text": null,
-   "free_tier": null,
-   "is_free": false,
-   "context_window": "1M",
-   "data_as_of": "2026-12-15",
-   "source_url": "https://cysuo.com/model-market",
-   "source_crawled_at": "2026-12-16T08:30:55.477Z",
-   "license": "CC BY 4.0",
-   "citation": "deepseek-v4-pro(词元所·博川科技)文本 输入价 ¥3.33/百万 tokens、输出价 ¥9.99/百万 tokens(数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/deepseek-v4-pro/?c=ai)",
-   "page_url": "https://17aitech.com/pricing/model/deepseek-v4-pro/"
-  },
-  {
    "model_key": "deepseek-v4-pro",
    "slug": "deepseek-v4-pro",
    "display_name": "deepseek-v4-pro",
@@ -2037,6 +2068,37 @@
    "source_crawled_at": "2026-12-16T08:30:55.349Z",
    "license": "CC BY 4.0",
    "citation": "deepseek-v4-pro(词元所·博川科技)文本 输入价 ¥6.21/百万 tokens、输出价 ¥18.63/百万 tokens(数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/deepseek-v4-pro/?c=ai)",
+   "page_url": "https://17aitech.com/pricing/model/deepseek-v4-pro/"
+  },
+  {
+   "model_key": "deepseek-v4-pro-0813",
+   "slug": "deepseek-v4-pro",
+   "display_name": "deepseek-v4-pro",
+   "provider_key": "baidu-ciyuansuo",
+   "provider_name": "词元所·博川科技",
+   "provider_kind": "aggregator",
+   "vendor": "词元所·博川科技",
+   "modality": "text",
+   "price_unit": "per_1m_tokens",
+   "unit_label": "元/百万 tokens",
+   "currency": "CNY",
+   "entry_price": 3.33,
+   "input_price": 3.33,
+   "output_price": 9.99,
+   "price_basis": "输入价与输出价分列;上下文分档价见档位表",
+   "is_entry_price": true,
+   "basis_is_floor": true,
+   "tiers": [],
+   "credit_rate": null,
+   "credit_text": null,
+   "free_tier": null,
+   "is_free": false,
+   "context_window": "1M",
+   "data_as_of": "2026-12-15",
+   "source_url": "https://cysuo.com/model-market",
+   "source_crawled_at": "2026-12-16T08:30:55.477Z",
+   "license": "CC BY 4.0",
+   "citation": "deepseek-v4-pro(词元所·博川科技)文本 输入价 ¥3.33/百万 tokens、输出价 ¥9.99/百万 tokens(数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/deepseek-v4-pro/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/deepseek-v4-pro/"
   },
   {
@@ -2990,6 +3052,68 @@
    "license": "CC BY 4.0",
    "citation": "doubao-seed-2.1-turbo(火山引擎方舟)文本 输入价 未公布、输出价 ¥15/百万 tokens(数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/doubao-seed-2-1-turbo/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/doubao-seed-2-1-turbo/"
+  },
+  {
+   "model_key": "Doubao-Seed-2.2-turbo",
+   "slug": "doubao-seed-2-2-turbo",
+   "display_name": "Doubao-Seed-2.2-turbo",
+   "provider_key": "volcengine-ark",
+   "provider_name": "火山引擎方舟",
+   "provider_kind": "official",
+   "vendor": "火山引擎方舟",
+   "modality": "text",
+   "price_unit": "per_1m_tokens",
+   "unit_label": "元/百万 tokens",
+   "currency": "CNY",
+   "entry_price": null,
+   "input_price": null,
+   "output_price": 15,
+   "price_basis": "输入价与输出价分列;上下文分档价见档位表",
+   "is_entry_price": true,
+   "basis_is_floor": true,
+   "tiers": [
+    {
+     "label": "在线推理（低优）·[0, 1024]K",
+     "price": null,
+     "unit_label": "元/百万 tokens",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 7.5,
+     "cache_price": null,
+     "params": null
+    },
+    {
+     "label": "在线推理（常规）·[0, 1024]K",
+     "price": null,
+     "unit_label": "元/百万 tokens",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 15,
+     "cache_price": null,
+     "params": null
+    },
+    {
+     "label": "批量推理·[0, 1024]K",
+     "price": null,
+     "unit_label": "元/百万 tokens",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 7.5,
+     "cache_price": null,
+     "params": null
+    }
+   ],
+   "credit_rate": null,
+   "credit_text": null,
+   "free_tier": null,
+   "is_free": false,
+   "context_window": "1M",
+   "data_as_of": "2026-12-16",
+   "source_url": "https://www.volcengine.com/docs/ark/model-pricing",
+   "source_crawled_at": "2026-12-17T00:49:23.287Z",
+   "license": "CC BY 4.0",
+   "citation": "Doubao-Seed-2.2-turbo(火山引擎方舟)文本 输入价 未公布、输出价 ¥15/百万 tokens(数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/doubao-seed-2-2-turbo/?c=ai)",
+   "page_url": "https://17aitech.com/pricing/model/doubao-seed-2-2-turbo/"
   },
   {
    "model_key": "Doubao-Seed-Audio-1.5",
@@ -4845,68 +4969,6 @@
    "source_crawled_at": "2026-12-16T08:30:55.470Z",
    "license": "CC BY 4.0",
    "citation": "glm-5.3(词元所·广州烽云信息科技有限公司)文本 输入价 ¥5.6/百万 tokens、输出价 ¥19.6/百万 tokens(数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/glm-5-3/?c=ai)",
-   "page_url": "https://17aitech.com/pricing/model/glm-5-3/"
-  },
-  {
-   "model_key": "glm-5.3",
-   "slug": "glm-5-3",
-   "display_name": "glm-5.3",
-   "provider_key": "baidu-ciyuansuo",
-   "provider_name": "词元所·智谱",
-   "provider_kind": "aggregator",
-   "vendor": "词元所·智谱",
-   "modality": "text",
-   "price_unit": "per_1m_tokens",
-   "unit_label": "元/百万 tokens",
-   "currency": "CNY",
-   "entry_price": 8,
-   "input_price": 8,
-   "output_price": 28,
-   "price_basis": "输入价与输出价分列;上下文分档价见档位表",
-   "is_entry_price": true,
-   "basis_is_floor": true,
-   "tiers": [],
-   "credit_rate": null,
-   "credit_text": null,
-   "free_tier": null,
-   "is_free": false,
-   "context_window": "1M",
-   "data_as_of": "2026-12-15",
-   "source_url": "https://cysuo.com/model-market",
-   "source_crawled_at": "2026-12-16T08:30:55.471Z",
-   "license": "CC BY 4.0",
-   "citation": "glm-5.3(词元所·智谱)文本 输入价 ¥8/百万 tokens、输出价 ¥28/百万 tokens(数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/glm-5-3/?c=ai)",
-   "page_url": "https://17aitech.com/pricing/model/glm-5-3/"
-  },
-  {
-   "model_key": "glm-5.3",
-   "slug": "glm-5-3",
-   "display_name": "glm-5.3",
-   "provider_key": "baidu-ciyuansuo",
-   "provider_name": "词元所·杭州水泽乾天科技有限公司",
-   "provider_kind": "aggregator",
-   "vendor": "词元所·杭州水泽乾天科技有限公司",
-   "modality": "text",
-   "price_unit": "per_1m_tokens",
-   "unit_label": "元/百万 tokens",
-   "currency": "CNY",
-   "entry_price": 4.24,
-   "input_price": 4.24,
-   "output_price": 14.84,
-   "price_basis": "输入价与输出价分列;上下文分档价见档位表",
-   "is_entry_price": true,
-   "basis_is_floor": true,
-   "tiers": [],
-   "credit_rate": null,
-   "credit_text": null,
-   "free_tier": null,
-   "is_free": false,
-   "context_window": "1M",
-   "data_as_of": "2026-12-15",
-   "source_url": "https://cysuo.com/model-market",
-   "source_crawled_at": "2026-12-16T08:30:55.342Z",
-   "license": "CC BY 4.0",
-   "citation": "glm-5.3(词元所·杭州水泽乾天科技有限公司)文本 输入价 ¥4.24/百万 tokens、输出价 ¥14.84/百万 tokens(数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/glm-5-3/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/glm-5-3/"
   },
   {
@@ -8081,11 +8143,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/video",
-   "source_crawled_at": "2026-12-15T12:30:34.588Z",
+   "source_crawled_at": "2026-12-16T12:31:34.959Z",
    "license": "CC BY 4.0",
-   "citation": "Kling 2.5 Turbo(快手可灵)视频生成 ¥0.3/秒(基准:无声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-2-5-turbo/?c=ai)",
+   "citation": "Kling 2.5 Turbo(快手可灵)视频生成 ¥0.3/秒(基准:无声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-2-5-turbo/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-2-5-turbo/"
   },
   {
@@ -8205,11 +8267,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/video",
-   "source_crawled_at": "2026-12-15T12:30:34.581Z",
+   "source_crawled_at": "2026-12-16T12:31:34.949Z",
    "license": "CC BY 4.0",
-   "citation": "Kling 2.6(快手可灵)视频生成 ¥0.3/秒(基准:无声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-2-6/?c=ai)",
+   "citation": "Kling 2.6(快手可灵)视频生成 ¥0.3/秒(基准:无声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-2-6/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-2-6/"
   },
   {
@@ -8359,11 +8421,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/video",
-   "source_crawled_at": "2026-12-15T12:30:34.558Z",
+   "source_crawled_at": "2026-12-16T12:31:34.926Z",
    "license": "CC BY 4.0",
-   "citation": "Kling 3.0(快手可灵)视频生成 ¥0.6/秒(基准:无声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-3-0/?c=ai)",
+   "citation": "Kling 3.0(快手可灵)视频生成 ¥0.6/秒(基准:无声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-3-0/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-3-0/"
   },
   {
@@ -8528,11 +8590,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/video",
-   "source_crawled_at": "2026-12-15T12:30:34.566Z",
+   "source_crawled_at": "2026-12-16T12:31:34.933Z",
    "license": "CC BY 4.0",
-   "citation": "Kling 3.0 Omni(快手可灵)视频生成 ¥0.6/秒(基准:无参考视频 x 无声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-3-0-omni/?c=ai)",
+   "citation": "Kling 3.0 Omni(快手可灵)视频生成 ¥0.6/秒(基准:无参考视频 x 无声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-3-0-omni/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-3-0-omni/"
   },
   {
@@ -8592,11 +8654,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/video",
-   "source_crawled_at": "2026-12-15T12:30:34.552Z",
+   "source_crawled_at": "2026-12-16T12:31:34.920Z",
    "license": "CC BY 4.0",
-   "citation": "kling-3.0-turbo(快手可灵)视频生成 ¥0.8/秒(基准:有声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-3-0-turbo/?c=ai)",
+   "citation": "kling-3.0-turbo(快手可灵)视频生成 ¥0.8/秒(基准:有声 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-3-0-turbo/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-3-0-turbo/"
   },
   {
@@ -8716,11 +8778,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/video",
-   "source_crawled_at": "2026-12-15T12:30:34.532Z",
+   "source_crawled_at": "2026-12-16T12:31:34.905Z",
    "license": "CC BY 4.0",
-   "citation": "Kling 4.0(快手可灵)视频生成 ¥1/秒(基准:无输入视频 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-4-0/?c=ai)",
+   "citation": "Kling 4.0(快手可灵)视频生成 ¥1/秒(基准:无输入视频 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-4-0/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-4-0/"
   },
   {
@@ -8780,12 +8842,91 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/video",
-   "source_crawled_at": "2026-12-15T12:30:34.546Z",
+   "source_crawled_at": "2026-12-16T12:31:34.913Z",
    "license": "CC BY 4.0",
-   "citation": "Kling 4.0 Flash(快手可灵)视频生成 ¥0.6/秒(基准:无输入视频 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-4-0-flash/?c=ai)",
+   "citation": "Kling 4.0 Flash(快手可灵)视频生成 ¥0.6/秒(基准:无输入视频 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-4-0-flash/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-4-0-flash/"
+  },
+  {
+   "model_key": "kling-4-5-preview",
+   "slug": "kling-4-5-preview",
+   "display_name": "Kling 4.5 Preview",
+   "provider_key": "kuaishou-kling",
+   "provider_name": "快手可灵",
+   "provider_kind": "official",
+   "vendor": "快手可灵",
+   "modality": "video",
+   "price_unit": "per_second",
+   "unit_label": "元/秒",
+   "currency": "CNY",
+   "entry_price": 0.3,
+   "input_price": null,
+   "output_price": 0.3,
+   "price_basis": "基准:无输入视频 × 480p(非全档最低价)",
+   "is_entry_price": true,
+   "basis_is_floor": true,
+   "tiers": [
+    {
+     "label": "无输入视频·1080p",
+     "price": 1.2,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 1.2,
+     "cache_price": null,
+     "params": {
+      "resolution": "1080p",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "无输入视频·480p",
+     "price": 0.3,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.3,
+     "cache_price": null,
+     "params": {
+      "resolution": "480p",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "样片生正片·1080p",
+     "price": 1.2,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 1.2,
+     "cache_price": null,
+     "params": {
+      "resolution": "1080p",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    }
+   ],
+   "credit_rate": {
+    "cny_per_credit": 1
+   },
+   "credit_text": "官方口径 1 积分 = 1 元",
+   "free_tier": null,
+   "is_free": false,
+   "context_window": null,
+   "data_as_of": "2026-12-16",
+   "source_url": "https://klingai.com/document-api/pricing/base/video",
+   "source_crawled_at": "2026-12-17T00:49:23.287Z",
+   "license": "CC BY 4.0",
+   "citation": "Kling 4.5 Preview(快手可灵)视频生成 ¥0.3/秒(基准:无输入视频 × 480p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-4-5-preview/?c=ai)",
+   "page_url": "https://17aitech.com/pricing/model/kling-4-5-preview/"
   },
   {
    "model_key": "kling-image-2-1",
@@ -8844,11 +8985,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/image",
-   "source_crawled_at": "2026-12-15T12:33:39.995Z",
+   "source_crawled_at": "2026-12-16T12:34:34.107Z",
    "license": "CC BY 4.0",
-   "citation": "Kling Image 2.1(快手可灵)文生图 ¥0.1/张(基准:文生图 × 最低档;官方口径 1 积分 = 0.025 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-image-2-1/?c=ai)",
+   "citation": "Kling Image 2.1(快手可灵)文生图 ¥0.1/张(基准:文生图 × 最低档;官方口径 1 积分 = 0.025 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-image-2-1/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-image-2-1/"
   },
   {
@@ -8888,11 +9029,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/image",
-   "source_crawled_at": "2026-12-15T12:33:39.975Z",
+   "source_crawled_at": "2026-12-16T12:34:34.086Z",
    "license": "CC BY 4.0",
-   "citation": "Kling Image 3.0(快手可灵)文生图 ¥0.2/张(基准:文生图、图生图 × 最低档;官方口径 1 积分 = 0.025 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-image-3-0/?c=ai)",
+   "citation": "Kling Image 3.0(快手可灵)文生图 ¥0.2/张(基准:文生图、图生图 × 最低档;官方口径 1 积分 = 0.025 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-image-3-0/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-image-3-0/"
   },
   {
@@ -8947,11 +9088,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/image",
-   "source_crawled_at": "2026-12-15T12:33:39.981Z",
+   "source_crawled_at": "2026-12-16T12:34:34.092Z",
    "license": "CC BY 4.0",
-   "citation": "Kling Image 3.0 Omni(快手可灵)文生图 ¥0.2/张(基准:文生图、图生图 × 最低档;官方口径 1 积分 = 0.025 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-image-3-0-omni/?c=ai)",
+   "citation": "Kling Image 3.0 Omni(快手可灵)文生图 ¥0.2/张(基准:文生图、图生图 × 最低档;官方口径 1 积分 = 0.025 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-image-3-0-omni/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-image-3-0-omni/"
   },
   {
@@ -9191,11 +9332,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/image",
-   "source_crawled_at": "2026-12-15T12:33:39.966Z",
+   "source_crawled_at": "2026-12-16T12:34:34.066Z",
    "license": "CC BY 4.0",
-   "citation": "Kling Image 4.0(快手可灵)文生图 ¥0.4/张(基准:单图 × 2K;官方口径 1 积分 = 0.025 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-image-4-0/?c=ai)",
+   "citation": "Kling Image 4.0(快手可灵)文生图 ¥0.4/张(基准:单图 × 2K;官方口径 1 积分 = 0.025 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-image-4-0/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-image-4-0/"
   },
   {
@@ -9235,11 +9376,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/image",
-   "source_crawled_at": "2026-12-15T12:33:39.987Z",
+   "source_crawled_at": "2026-12-16T12:34:34.102Z",
    "license": "CC BY 4.0",
-   "citation": "Kling Image O1(快手可灵)文生图 ¥0.2/张(基准:文生图、图生图 × 最低档;官方口径 1 积分 = 0.025 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-image-o1/?c=ai)",
+   "citation": "Kling Image O1(快手可灵)文生图 ¥0.2/张(基准:文生图、图生图 × 最低档;官方口径 1 积分 = 0.025 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-image-o1/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-image-o1/"
   },
   {
@@ -9329,11 +9470,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://klingai.com/document-api/pricing/base/video",
-   "source_crawled_at": "2026-12-15T12:30:34.574Z",
+   "source_crawled_at": "2026-12-16T12:31:34.942Z",
    "license": "CC BY 4.0",
-   "citation": "Kling O1(快手可灵)视频生成 ¥0.6/秒(基准:无参考视频 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/kling-o1/?c=ai)",
+   "citation": "Kling O1(快手可灵)视频生成 ¥0.6/秒(基准:无参考视频 × 720p;官方口径 1 积分 = 1 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/kling-o1/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/kling-o1/"
   },
   {
@@ -13243,6 +13384,327 @@
    "license": "CC BY 4.0",
    "citation": "pixverse-v6-t2v(阿里云百炼)视频生成 ¥0.15/秒(基准档价(非全档最低价);数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/pixverse-v6-t2v/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/pixverse-v6-t2v/"
+  },
+  {
+   "model_key": "pixverse/pixverse-v7-it2v",
+   "slug": "pixverse-v7-it2v",
+   "display_name": "pixverse-v7-it2v",
+   "provider_key": "aliyun-bailian",
+   "provider_name": "阿里云百炼",
+   "provider_kind": "official",
+   "vendor": "阿里云百炼",
+   "modality": "video",
+   "price_unit": "per_second",
+   "unit_label": "元/秒",
+   "currency": "CNY",
+   "entry_price": 0.235,
+   "input_price": null,
+   "output_price": 0.235,
+   "price_basis": "本价格为基准档(基准能力 × 最低分辨率),非全档最低价",
+   "is_entry_price": true,
+   "basis_is_floor": true,
+   "tiers": [
+    {
+     "label": "1080P",
+     "price": 0.939,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.939,
+     "cache_price": null,
+     "params": {
+      "resolution": "1080P",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "2K",
+     "price": 1.76,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 1.76,
+     "cache_price": null,
+     "params": {
+      "resolution": "2K",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "720P",
+     "price": 0.469,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.469,
+     "cache_price": null,
+     "params": {
+      "resolution": "720P",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "无声视频audio=false·480P",
+     "price": 0.235,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.235,
+     "cache_price": null,
+     "params": {
+      "resolution": "480P",
+      "has_audio": false,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "有声视频audio=true·480P",
+     "price": 0.235,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.235,
+     "cache_price": null,
+     "params": {
+      "resolution": "480P",
+      "has_audio": true,
+      "duration_sec": null,
+      "fps": null
+     }
+    }
+   ],
+   "credit_rate": null,
+   "credit_text": null,
+   "free_tier": null,
+   "is_free": false,
+   "context_window": null,
+   "data_as_of": "2026-12-16",
+   "source_url": "https://help.aliyun.com/zh/model-studio/billing",
+   "source_crawled_at": "2026-12-17T00:49:23.287Z",
+   "license": "CC BY 4.0",
+   "citation": "pixverse-v7-it2v(阿里云百炼)视频生成 ¥0.235/秒(基准档价(非全档最低价);数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/pixverse-v7-it2v/?c=ai)",
+   "page_url": "https://17aitech.com/pricing/model/pixverse-v7-it2v/"
+  },
+  {
+   "model_key": "pixverse/pixverse-v7-r2v",
+   "slug": "pixverse-v7-r2v",
+   "display_name": "pixverse-v7-r2v",
+   "provider_key": "aliyun-bailian",
+   "provider_name": "阿里云百炼",
+   "provider_kind": "official",
+   "vendor": "阿里云百炼",
+   "modality": "video",
+   "price_unit": "per_second",
+   "unit_label": "元/秒",
+   "currency": "CNY",
+   "entry_price": 0.235,
+   "input_price": null,
+   "output_price": 0.235,
+   "price_basis": "本价格为基准档(基准能力 × 最低分辨率),非全档最低价",
+   "is_entry_price": true,
+   "basis_is_floor": true,
+   "tiers": [
+    {
+     "label": "1080P",
+     "price": 0.939,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.939,
+     "cache_price": null,
+     "params": {
+      "resolution": "1080P",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "2K",
+     "price": 1.76,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 1.76,
+     "cache_price": null,
+     "params": {
+      "resolution": "2K",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "720P",
+     "price": 0.469,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.469,
+     "cache_price": null,
+     "params": {
+      "resolution": "720P",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "无声视频audio=false·480P",
+     "price": 0.235,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.235,
+     "cache_price": null,
+     "params": {
+      "resolution": "480P",
+      "has_audio": false,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "有声视频audio=true·480P",
+     "price": 0.235,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.235,
+     "cache_price": null,
+     "params": {
+      "resolution": "480P",
+      "has_audio": true,
+      "duration_sec": null,
+      "fps": null
+     }
+    }
+   ],
+   "credit_rate": null,
+   "credit_text": null,
+   "free_tier": null,
+   "is_free": false,
+   "context_window": null,
+   "data_as_of": "2026-12-16",
+   "source_url": "https://help.aliyun.com/zh/model-studio/billing",
+   "source_crawled_at": "2026-12-17T00:49:23.287Z",
+   "license": "CC BY 4.0",
+   "citation": "pixverse-v7-r2v(阿里云百炼)视频生成 ¥0.235/秒(基准档价(非全档最低价);数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/pixverse-v7-r2v/?c=ai)",
+   "page_url": "https://17aitech.com/pricing/model/pixverse-v7-r2v/"
+  },
+  {
+   "model_key": "pixverse/pixverse-v7-t2v",
+   "slug": "pixverse-v7-t2v",
+   "display_name": "pixverse-v7-t2v",
+   "provider_key": "aliyun-bailian",
+   "provider_name": "阿里云百炼",
+   "provider_kind": "official",
+   "vendor": "阿里云百炼",
+   "modality": "video",
+   "price_unit": "per_second",
+   "unit_label": "元/秒",
+   "currency": "CNY",
+   "entry_price": 0.235,
+   "input_price": null,
+   "output_price": 0.235,
+   "price_basis": "本价格为基准档(基准能力 × 最低分辨率),非全档最低价",
+   "is_entry_price": true,
+   "basis_is_floor": true,
+   "tiers": [
+    {
+     "label": "1080P",
+     "price": 0.939,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.939,
+     "cache_price": null,
+     "params": {
+      "resolution": "1080P",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "2K",
+     "price": 1.76,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 1.76,
+     "cache_price": null,
+     "params": {
+      "resolution": "2K",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "720P",
+     "price": 0.469,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.469,
+     "cache_price": null,
+     "params": {
+      "resolution": "720P",
+      "has_audio": null,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "无声视频audio=false·480P",
+     "price": 0.235,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.235,
+     "cache_price": null,
+     "params": {
+      "resolution": "480P",
+      "has_audio": false,
+      "duration_sec": null,
+      "fps": null
+     }
+    },
+    {
+     "label": "有声视频audio=true·480P",
+     "price": 0.235,
+     "unit_label": "元/秒",
+     "currency": "CNY",
+     "input_price": null,
+     "output_price": 0.235,
+     "cache_price": null,
+     "params": {
+      "resolution": "480P",
+      "has_audio": true,
+      "duration_sec": null,
+      "fps": null
+     }
+    }
+   ],
+   "credit_rate": null,
+   "credit_text": null,
+   "free_tier": null,
+   "is_free": false,
+   "context_window": null,
+   "data_as_of": "2026-12-16",
+   "source_url": "https://help.aliyun.com/zh/model-studio/billing",
+   "source_crawled_at": "2026-12-17T00:49:23.287Z",
+   "license": "CC BY 4.0",
+   "citation": "pixverse-v7-t2v(阿里云百炼)视频生成 ¥0.235/秒(基准档价(非全档最低价);数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/pixverse-v7-t2v/?c=ai)",
+   "page_url": "https://17aitech.com/pricing/model/pixverse-v7-t2v/"
   },
   {
    "model_key": "qwen-audio-3.0-asr-flash-streaming",
@@ -19633,11 +20095,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://platform.vidu.cn/docs/overview/pricing",
-   "source_crawled_at": "2026-12-15T12:33:36.257Z",
+   "source_crawled_at": "2026-12-16T12:34:41.904Z",
    "license": "CC BY 4.0",
-   "citation": "viduq1(生数科技 Vidu)视频生成 ¥0.625/张(基准:参考生图 × 1080p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/viduq1/?c=ai)",
+   "citation": "viduq1(生数科技 Vidu)视频生成 ¥0.625/张(基准:参考生图 × 1080p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/viduq1/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/viduq1/"
   },
   {
@@ -19802,11 +20264,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://platform.vidu.cn/docs/overview/pricing",
-   "source_crawled_at": "2026-12-15T12:33:36.247Z",
+   "source_crawled_at": "2026-12-16T12:34:41.894Z",
    "license": "CC BY 4.0",
-   "citation": "viduq2(生数科技 Vidu)文生图 ¥0.1875/张(基准:文生图 × 1080p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/viduq2/?c=ai)",
+   "citation": "viduq2(生数科技 Vidu)文生图 ¥0.1875/张(基准:文生图 × 1080p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/viduq2/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/viduq2/"
   },
   {
@@ -20606,11 +21068,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://platform.vidu.cn/docs/overview/pricing",
-   "source_crawled_at": "2026-12-15T12:33:36.235Z",
+   "source_crawled_at": "2026-12-16T12:34:41.887Z",
    "license": "CC BY 4.0",
-   "citation": "viduq3(生数科技 Vidu)视频生成 ¥0.2188/秒(基准:参考生视频 × 540p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/viduq3/?c=ai)",
+   "citation": "viduq3(生数科技 Vidu)视频生成 ¥0.2188/秒(基准:参考生视频 × 540p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/viduq3/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/viduq3/"
   },
   {
@@ -20948,11 +21410,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://platform.vidu.cn/docs/overview/pricing",
-   "source_crawled_at": "2026-12-15T12:33:36.227Z",
+   "source_crawled_at": "2026-12-16T12:34:41.875Z",
    "license": "CC BY 4.0",
-   "citation": "viduq3-mix(生数科技 Vidu)视频生成 ¥0.75/秒(基准:参考生视频 × 720p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/viduq3-mix/?c=ai)",
+   "citation": "viduq3-mix(生数科技 Vidu)视频生成 ¥0.75/秒(基准:参考生视频 × 720p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/viduq3-mix/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/viduq3-mix/"
   },
   {
@@ -21104,11 +21566,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://platform.vidu.cn/docs/overview/pricing",
-   "source_crawled_at": "2026-12-15T12:33:36.197Z",
+   "source_crawled_at": "2026-12-16T12:34:41.837Z",
    "license": "CC BY 4.0",
-   "citation": "viduq3-pro(生数科技 Vidu)视频生成 ¥0.2813/秒(基准:图生、文生、首尾帧 × 540p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/viduq3-pro/?c=ai)",
+   "citation": "viduq3-pro(生数科技 Vidu)视频生成 ¥0.2813/秒(基准:图生、文生、首尾帧 × 540p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/viduq3-pro/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/viduq3-pro/"
   },
   {
@@ -21168,11 +21630,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://platform.vidu.cn/docs/overview/pricing",
-   "source_crawled_at": "2026-12-15T12:33:36.217Z",
+   "source_crawled_at": "2026-12-16T12:34:41.868Z",
    "license": "CC BY 4.0",
-   "citation": "viduq3-pro-fast(生数科技 Vidu)视频生成 ¥0.375/秒(基准:图生视频 × 720p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/viduq3-pro-fast/?c=ai)",
+   "citation": "viduq3-pro-fast(生数科技 Vidu)视频生成 ¥0.375/秒(基准:图生视频 × 720p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/viduq3-pro-fast/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/viduq3-pro-fast/"
   },
   {
@@ -21662,11 +22124,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://platform.vidu.cn/docs/overview/pricing",
-   "source_crawled_at": "2026-12-15T12:33:36.208Z",
+   "source_crawled_at": "2026-12-16T12:34:41.856Z",
    "license": "CC BY 4.0",
-   "citation": "viduq3-turbo(生数科技 Vidu)视频生成 ¥0.2188/秒(基准:图生、文生、首尾帧 × 540p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/viduq3-turbo/?c=ai)",
+   "citation": "viduq3-turbo(生数科技 Vidu)视频生成 ¥0.2188/秒(基准:图生、文生、首尾帧 × 540p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/viduq3-turbo/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/viduq3-turbo/"
   },
   {
@@ -22079,11 +22541,11 @@
    "free_tier": null,
    "is_free": false,
    "context_window": null,
-   "data_as_of": "2026-12-15",
+   "data_as_of": "2026-12-16",
    "source_url": "https://platform.vidu.cn/docs/overview/pricing",
-   "source_crawled_at": "2026-12-15T12:33:36.176Z",
+   "source_crawled_at": "2026-12-16T12:34:41.787Z",
    "license": "CC BY 4.0",
-   "citation": "viduq4-preview(生数科技 Vidu)视频生成 ¥0.2813/秒(基准:图生、参考生 × 540p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-15;来源 https://17aitech.com/pricing/model/viduq4-preview/?c=ai)",
+   "citation": "viduq4-preview(生数科技 Vidu)视频生成 ¥0.2813/秒(基准:图生、参考生 × 540p;官方口径 1 积分 = 0.03125 元;数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/viduq4-preview/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/viduq4-preview/"
   },
   {
@@ -26415,6 +26877,48 @@
    "license": "CC BY 4.0",
    "citation": "Xing-Audio4.0-ASR-Preview(硅基流动 SiliconFlow)音频 ¥0.0002/秒(基准档价(非全档最低价);数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/xing-audio4-0-asr-preview/?c=ai)",
    "page_url": "https://17aitech.com/pricing/model/xing-audio4-0-asr-preview/"
+  },
+  {
+   "model_key": "XingChenAGI/Xing4.1-Preview",
+   "slug": "xing4-1-preview",
+   "display_name": "Xing4.1-Preview",
+   "provider_key": "siliconflow",
+   "provider_name": "硅基流动 SiliconFlow",
+   "provider_kind": "aggregator",
+   "vendor": "硅基流动 SiliconFlow",
+   "modality": "text",
+   "price_unit": "per_1m_tokens",
+   "unit_label": "元/百万 tokens",
+   "currency": "CNY",
+   "entry_price": 0.3,
+   "input_price": 0.3,
+   "output_price": 1.2,
+   "price_basis": "输入价与输出价分列;上下文分档价见档位表",
+   "is_entry_price": true,
+   "basis_is_floor": true,
+   "tiers": [
+    {
+     "label": "默认",
+     "price": 0.3,
+     "unit_label": "元/百万 tokens",
+     "currency": "CNY",
+     "input_price": 0.3,
+     "output_price": 1.2,
+     "cache_price": 0.015,
+     "params": null
+    }
+   ],
+   "credit_rate": null,
+   "credit_text": null,
+   "free_tier": null,
+   "is_free": false,
+   "context_window": "1M",
+   "data_as_of": "2026-12-16",
+   "source_url": "https://siliconflow.cn/pricing",
+   "source_crawled_at": "2026-12-17T00:49:23.287Z",
+   "license": "CC BY 4.0",
+   "citation": "Xing4.1-Preview(硅基流动 SiliconFlow)文本 输入价 ¥0.3/百万 tokens、输出价 ¥1.2/百万 tokens(数据截至 2026-12-16;来源 https://17aitech.com/pricing/model/xing4-1-preview/?c=ai)",
+   "page_url": "https://17aitech.com/pricing/model/xing4-1-preview/"
   },
   {
    "model_key": "Xing/Xing4.1-Preview",
