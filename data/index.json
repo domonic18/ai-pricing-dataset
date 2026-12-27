@@ -1,5 +1,5 @@
 {
- "snapshot_at": "2026-12-26T01:37:48+00:00",
+ "snapshot_at": "2026-12-27T00:59:57+00:00",
  "series": [
   {
    "date": "2026-10-29",
@@ -463,7 +463,15 @@
    "velocity": 0.8,
    "acceleration": -1.8,
    "intelligence_index": 100.04,
-   "event_count": 41
+   "event_count": 43
+  },
+  {
+   "date": "2026-12-26",
+   "capability": 100,
+   "velocity": 0.8,
+   "acceleration": 0,
+   "intelligence_index": 100.04,
+   "event_count": 37
   }
  ],
  "models": [
