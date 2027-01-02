@@ -1,5 +1,5 @@
 {
- "snapshot_at": "2027-01-01T02:03:46+00:00",
+ "snapshot_at": "2027-01-02T02:10:26+00:00",
  "series": [
   {
    "date": "2026-10-29",
@@ -447,7 +447,7 @@
    "velocity": 7.9,
    "acceleration": -1.9,
    "intelligence_index": 100.39,
-   "event_count": 66
+   "event_count": 67
   },
   {
    "date": "2026-12-24",
@@ -511,7 +511,15 @@
    "velocity": 0.8,
    "acceleration": -1.5,
    "intelligence_index": 100.04,
-   "event_count": 33
+   "event_count": 41
+  },
+  {
+   "date": "2027-01-01",
+   "capability": 100,
+   "velocity": 0.8,
+   "acceleration": 0,
+   "intelligence_index": 100.04,
+   "event_count": 30
   }
  ],
  "models": [
